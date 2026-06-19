@@ -1,0 +1,28 @@
+/* Contenedor general: borde redondeado + borde gris como las related lists nativas */
+.related-list-container {
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    background-color: #ffffff;
+    margin-bottom: 1rem;
+}
+
+/* Header: fondo gris igual que las related lists nativas */
+.related-list-header {
+    background-color: #f3f2f2;
+    border-bottom: 1px solid #dddbda;
+    border-radius: 0.25rem 0.25rem 0 0;
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+}
+
+/* Body: fondo blanco, sin padding extra para que el datatable ocupe todo el ancho */
+.related-list-body {
+    background-color: #ffffff;
+    border-radius: 0 0 0.25rem 0.25rem;
+    overflow: hidden;
+}
+
+/* Quitar bordes internos del datatable para que se integre limpiamente */
+.related-list-body lightning-datatable {
+    display: block;
+}

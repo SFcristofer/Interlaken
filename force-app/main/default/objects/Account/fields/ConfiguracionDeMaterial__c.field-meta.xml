@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ConfiguracionDeMaterial__c</fullName>
+    <label>Configuración de material</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Finos</fullName>
+                <default>false</default>
+                <label>Finos</label>
+            </value>
+            <value>
+                <fullName>Greña</fullName>
+                <default>false</default>
+                <label>Greña</label>
+            </value>
+            <value>
+                <fullName>Molido Lavado</fullName>
+                <default>false</default>
+                <label>Molido Lavado</label>
+            </value>
+            <value>
+                <fullName>Molido Limpio</fullName>
+                <default>false</default>
+                <label>Molido Limpio</label>
+            </value>
+            <value>
+                <fullName>Molido Prelavado</fullName>
+                <default>false</default>
+                <label>Molido Prelavado</label>
+            </value>
+            <value>
+                <fullName>Molido Sucio</fullName>
+                <default>false</default>
+                <label>Molido Sucio</label>
+            </value>
+            <value>
+                <fullName>Pacas</fullName>
+                <default>false</default>
+                <label>Pacas</label>
+            </value>
+            <value>
+                <fullName>Pelet Reprocesado</fullName>
+                <default>false</default>
+                <label>Pelet Reprocesado</label>
+            </value>
+            <value>
+                <fullName>Pelet Sucio</fullName>
+                <default>false</default>
+                <label>Pelet Sucio</label>
+            </value>
+            <value>
+                <fullName>Pelet Virgen</fullName>
+                <default>false</default>
+                <label>Pelet Virgen</label>
+            </value>
+            <value>
+                <fullName>Plastas</fullName>
+                <default>false</default>
+                <label>Plastas</label>
+            </value>
+            <value>
+                <fullName>Polvo</fullName>
+                <default>false</default>
+                <label>Polvo</label>
+            </value>
+            <value>
+                <fullName>Preformas</fullName>
+                <default>false</default>
+                <label>Preformas</label>
+            </value>
+            <value>
+                <fullName>Rollos</fullName>
+                <default>false</default>
+                <label>Rollos</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>6</visibleLines>
+</CustomField>

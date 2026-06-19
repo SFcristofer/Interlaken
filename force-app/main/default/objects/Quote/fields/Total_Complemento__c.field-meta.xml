@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Total_Complemento__c</fullName>
+    <label>Total Complemento</label>
+    <summarizedField>Complemento_adicional__c.Total__c</summarizedField>
+    <summaryForeignKey>Complemento_adicional__c.Cotizacion__c</summaryForeignKey>
+    <summaryOperation>sum</summaryOperation>
+    <trackHistory>false</trackHistory>
+    <type>Summary</type>
+</CustomField>

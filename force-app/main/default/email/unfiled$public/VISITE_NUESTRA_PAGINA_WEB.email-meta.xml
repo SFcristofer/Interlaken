@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>VISITE NUESTRA PAGINA WEB</name>
+    <style>none</style>
+    <subject>MONTACARGAS HELI .:: VISITE NUESTRA PAGINA WEB ::.</subject>
+    <textOnly>Apreciable {!Lead.Name}
+
+Lo invitamos a visitar nuestra nueva página WEB para que pueda conocer los montacargas y todos los equipos que ofrecemos.
+
+
+Somos distribuidores de la marca de montacargas HELI.
+
+
+Podrá ver videos, fichas técnicas, solicitar cotizaciones de arrendamiento y conocer noticias relevantes de nuestra compañía.
+
+
+Nuestros especialistas están listos para apoyarlo mediante un chat en vivo. Ahora nuestros clientes también pueden levantar un ticket vía web para solicitar un servicio de mantenimiento.
+
+
+
+
+Los esperamos en nuestro sitio WEB!
+
+
+Interlaken Maquinaria SA de CV
+{!User.Name}
+{!User.Title}
+Tel Oficina : {!User.Phone}
+Celular :   {!User.MobilePhone}
+http://helimontacargas.com.mx/</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

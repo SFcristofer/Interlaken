@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Condiciones_Generales__c</fullName>
+    <defaultValue>(&quot;Cotización válida por 30 días.&quot; &amp; BR() &amp;
+&quot;Precios cotizados sin IVA. Aplica IVA del 16%.&quot; &amp; BR() &amp;
+&quot;Los equipos se deben pagar al 100% antes de ser entregados así como el flete en caso de que aplique.&quot; &amp; BR() &amp;
+&quot;El precio del flete en la Ciudad de México y área Metropolitana es sin costo en equipos contrabalanceados por debajo de 3.5 toneladas de capacidad de carga del equipo con alturas estándar. (Para entregar en otros Estados y equipos con alturas especiales, los fletes tienen un costo adicional).&quot; &amp; BR() &amp;
+&quot;Anticipo del 50%, el otro 50% restante una vez el equipo esté en nuestras instalaciones. (En caso de no existir en inventario).&quot; &amp; BR() &amp;
+&quot;Interlaken Maquinaria cuenta con refacciones originales de la marca Heli y todos los conocimientos técnicos para reparar los equipos.&quot; &amp; BR() &amp;
+&quot;Sujeto a disponibilidad.&quot;)</defaultValue>
+    <label>Condiciones Generales</label>
+    <length>131072</length>
+    <trackHistory>false</trackHistory>
+    <type>LongTextArea</type>
+    <visibleLines>10</visibleLines>
+</CustomField>

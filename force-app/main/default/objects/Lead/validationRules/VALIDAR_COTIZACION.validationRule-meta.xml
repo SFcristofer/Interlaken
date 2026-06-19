@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VALIDAR_COTIZACION</fullName>
+    <active>false</active>
+    <description>VALIDAR COTIZACION</description>
+    <errorConditionFormula>AND( ISPICKVAL( Status,&quot;Cotizado&quot; )  || ISPICKVAL( Status,&quot;En proceso&quot; ) || ISPICKVAL( Status,&quot;Convertido&quot; ) ,  Cotizaci_n_validada__c  = False)</errorConditionFormula>
+    <errorMessage>SE NECESITA SOLICTAR LA VALIDACIÓN DE TU COTIZACIÓN, DANDOLE CLIC EN EL CAMPO DE REVISIÓN DE COTIZACIÓN</errorMessage>
+</ValidationRule>

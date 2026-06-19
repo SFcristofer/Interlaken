@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Membrete_est_ndar_Interlaken</letterhead>
+    <name>SEGUIMIENTO</name>
+    <style>freeForm</style>
+    <subject>SEGUIENTO AL PROSPECTO: {!Lead.Name}</subject>
+    <textOnly>Estimado {!Lead.OwnerFullName},
+
+Recuerda contactar a tu cliente: {!Lead.Name}  para darle el seguimiento o aclarar dudas de su cotización.
+
+Si tu cliente ya no esta interesado, cambia el estatus a Descalificado.
+
+{!Lead.Link}</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

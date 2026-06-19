@@ -1,0 +1,14 @@
+<table border="0" cellpadding="5" width="600" cellspacing="5" height="400" >
+<tr valign="top" height="50" >
+<td tEditID="c1r1" style=" background-color:#FFFFFF; bEditID:r3st1; color:#000000; bLabel:main; font-size:12pt; font-family:arial;" aEditID="c1r1" locked="0" >
+<![CDATA[<span style="color: rgb(0, 0, 0); font-family: arial; font-size: 12pt; background-color: rgb(255, 255, 255);">Estimado Cliente</span><div style=""><font face="arial"><span style="background-color: rgb(255, 255, 255);">{!Lead.Name}</span></font></div>]]></td>
+</tr>
+<tr valign="top" height="300" >
+<td tEditID="c1r2" style=" background-color:#FFFFFF; bEditID:r3st1; color:#000000; bLabel:main; font-size:12pt; font-family:arial;" aEditID="c1r2" locked="0" >
+<![CDATA[<div><font face="arial"><span style="font-size: 12pt;">Espero que se encuentre muy bien. Es un placer atender su solicitud de cotización</span><span style="font-size: 12pt;">.&nbsp;Para su referencia, he adjuntado la cotización completa en formato PDF al final de este correo electrónico.</span></font></div><div style="font-size: 12pt;"><div dir="auto">&nbsp;</div><div dir="auto">Nos enorgullece ofrecerle maquinaria para manejo de materiales de la más alta calidad y confiabilidad, respaldados por nuestro compromiso de brindar un excelente servicio. Contamos con un amplio inventario de refacciones y mecánicos profesionales a nivel nacional. Nuestro equipo de expertos está listo para asistirlo en cualquier consulta adicional y asesorarlo en&nbsp;la elección del equipo que mejor se adapte a sus necesidades.</div><div dir="auto">&nbsp;</div><div dir="auto">¡Esperamos poder trabajar juntos y satisfacer sus necesidades de manejo de materiales!</div><div dir="auto">&nbsp;</div><div dir="auto">Quedo a la espera de sus comentarios y aprobación para proceder con el pedido.&nbsp;</div><div dir="auto">&nbsp;</div><div dir="auto">Atentamente,</div></div>]]></td>
+</tr>
+<tr valign="top" height="50" >
+<td tEditID="c1r3" style=" background-color:#FFFFFF; bEditID:r3st1; color:#000000; bLabel:main; font-size:12pt; font-family:arial;" aEditID="c1r3" locked="0" >
+<![CDATA[<span style="background-color: rgb(255, 255, 255);">Ing. Fernando A. Ávila Castillo</span><div><img src="https://d36000000z50zeas.file.force.com/servlet/servlet.ImageServer?id=0153u000001nxDK&amp;oid=00DVD00000EBXmz" border="0" align="left" alt=""><br><div><span style="background-color: rgb(255, 255, 255);"><br></span></div></div>]]></td>
+</tr>
+</table>

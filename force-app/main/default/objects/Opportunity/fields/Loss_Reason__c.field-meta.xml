@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Loss_Reason__c</fullName>
+    <label>Razón de pérdida</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>StageName</controllingField>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Compró con otra marca</fullName>
+                <default>false</default>
+                <label>Compró con otra marca</label>
+            </value>
+            <value>
+                <fullName>El precio fue alto</fullName>
+                <default>false</default>
+                <label>El precio fue alto</label>
+            </value>
+            <value>
+                <fullName>No contamos con el equipo que necesita</fullName>
+                <default>false</default>
+                <label>No contamos con el equipo que necesita</label>
+            </value>
+            <value>
+                <fullName>Sin decisión / respuesta</fullName>
+                <default>false</default>
+                <label>Sin decisión / respuesta</label>
+            </value>
+            <value>
+                <fullName>Sin presupuesto</fullName>
+                <default>false</default>
+                <label>Sin presupuesto</label>
+            </value>
+            <value>
+                <fullName>Perdida contra competidor</fullName>
+                <default>false</default>
+                <label>Perdida contra competidor</label>
+            </value>
+            <value>
+                <fullName>Otro</fullName>
+                <default>false</default>
+                <label>Otro</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Cerrada perdida</controllingFieldValue>
+            <valueName>Compró con otra marca</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cerrada perdida</controllingFieldValue>
+            <valueName>El precio fue alto</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cerrada perdida</controllingFieldValue>
+            <valueName>No contamos con el equipo que necesita</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cerrada perdida</controllingFieldValue>
+            <valueName>Sin decisión / respuesta</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cerrada perdida</controllingFieldValue>
+            <valueName>Sin presupuesto</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cerrada perdida</controllingFieldValue>
+            <valueName>Perdida contra competidor</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Cerrada perdida</controllingFieldValue>
+            <valueName>Otro</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

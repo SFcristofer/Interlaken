@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- No enviar correos de seguimientos --></label>
+    <name>No_enviar_correos_de_seguimientos__c</name>
+</CustomFieldTranslation>

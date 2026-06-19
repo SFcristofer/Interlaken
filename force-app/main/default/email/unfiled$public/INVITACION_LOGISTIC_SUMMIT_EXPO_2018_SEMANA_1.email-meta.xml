@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>false</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>INVITACION LOGISTIC SUMMIT &amp; EXPO 2018 SEMANA 1</name>
+    <style>none</style>
+    <subject>INVITACION MONTACARGAS HELI EN LOGISTIC SUMMIT &amp; EXPO 2018</subject>
+    <textOnly>Interlaken Maquinaria SA de CV
+http://helimontacargas.com.mx/
+info@interlakenmaq.com
+Teléfono: (55) 33005105</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

@@ -1,0 +1,6 @@
+<table border="0" cellpadding="5" width="550" cellspacing="5" height="400" >
+<tr valign="top" height="400" >
+<td tEditID="c1r1" style=" background-color:#FFFFFF; bEditID:r3st1; color:#000000; bLabel:main; font-size:12pt; font-family:arial;" aEditID="c1r1" locked="0" >
+<![CDATA[<div>Estimado {!Lead.OwnerFullName},</div><div><br></div>Se te ha asignado un Nuevo Prospecto en Sales Force:<div><br></div><div>- Nombre del prospecto:&nbsp;{!Lead.Name}</div><div>- Origen del prospecto:&nbsp;{!Lead.LeadSource}</div><div>- Potencial del negocio:&nbsp;{!Lead.PotencialDeNegocio__c}</div><div>- Detalles:&nbsp;{!Lead.Link}</div><div><br></div><div>- Descripción:&nbsp;{!Lead.Description}</div><div><br></div>]]></td>
+</tr>
+</table>

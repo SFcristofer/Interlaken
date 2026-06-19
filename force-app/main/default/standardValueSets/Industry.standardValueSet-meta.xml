@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Agencias Aduanales</fullName>
+        <default>false</default>
+        <label>Agencias Aduanales</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Agricultura</fullName>
+        <default>false</default>
+        <label>Agricultura</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Alimentos y Bebidas</fullName>
+        <default>false</default>
+        <label>Alimentos y Bebidas</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Almacenaje y Maniobras</fullName>
+        <default>false</default>
+        <label>Almacenaje y Maniobras</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Automotriz</fullName>
+        <default>false</default>
+        <label>Automotriz</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Banca</fullName>
+        <default>false</default>
+        <label>Banca</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Biotecnología</fullName>
+        <default>false</default>
+        <label>Biotecnología</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Comunicaciones</fullName>
+        <default>false</default>
+        <label>Comunicaciones</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Construcción</fullName>
+        <default>false</default>
+        <label>Construcción</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Consultoría</fullName>
+        <default>false</default>
+        <label>Consultoría</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Distribución y Logística</fullName>
+        <default>false</default>
+        <label>Distribución y Logística</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Distribuidor de materias primas</fullName>
+        <default>false</default>
+        <label>Distribuidor de materias primas</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Distribuidor de Montacargas</fullName>
+        <default>false</default>
+        <label>Distribuidor de Montacargas</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Educación</fullName>
+        <default>false</default>
+        <label>Educación</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Electrónica</fullName>
+        <default>false</default>
+        <label>Electrónica</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Embotelladoras</fullName>
+        <default>false</default>
+        <label>Embotelladoras</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Energía</fullName>
+        <default>false</default>
+        <label>Energía</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Entretenimiento</fullName>
+        <default>false</default>
+        <label>Entretenimiento</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Farmacéutica</fullName>
+        <default>false</default>
+        <label>Farmacéutica</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Financiera</fullName>
+        <default>false</default>
+        <label>Financiera</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Gobierno</fullName>
+        <default>false</default>
+        <label>Gobierno</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Ingeniería</fullName>
+        <default>false</default>
+        <label>Ingeniería</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Manufactura</fullName>
+        <default>false</default>
+        <label>Manufactura</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Maquinaria</fullName>
+        <default>false</default>
+        <label>Maquinaria</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Medio Ambiente</fullName>
+        <default>false</default>
+        <label>Medio Ambiente</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Medios de comunicación</fullName>
+        <default>false</default>
+        <label>Medios de comunicación</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Minorista</fullName>
+        <default>false</default>
+        <label>Minorista</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Otro</fullName>
+        <default>false</default>
+        <label>Otro</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Paquetería y mensajería</fullName>
+        <default>false</default>
+        <label>Paquetería y mensajería</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Productos químicos</fullName>
+        <default>false</default>
+        <label>Productos químicos</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Reciclador</fullName>
+        <default>false</default>
+        <label>Reciclador</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Recreación</fullName>
+        <default>false</default>
+        <label>Recreación</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Refinerías</fullName>
+        <default>false</default>
+        <label>Refinerías</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Seguros</fullName>
+        <default>false</default>
+        <label>Seguros</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Sin fines de lucro</fullName>
+        <default>false</default>
+        <label>Sin fines de lucro</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Tecnología</fullName>
+        <default>false</default>
+        <label>Tecnología</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Telecomunicaciones</fullName>
+        <default>false</default>
+        <label>Telecomunicaciones</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Terminales Ferroviarias</fullName>
+        <default>false</default>
+        <label>Terminales Ferroviarias</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Terminales Portuarias</fullName>
+        <default>false</default>
+        <label>Terminales Portuarias</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Textil y calzado</fullName>
+        <default>false</default>
+        <label>Textil y calzado</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Transformadoras de Plástico</fullName>
+        <default>false</default>
+        <label>Transformadoras de Plástico</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Transporte</fullName>
+        <default>false</default>
+        <label>Transporte</label>
+    </standardValue>
+</StandardValueSet>

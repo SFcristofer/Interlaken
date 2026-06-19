@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Membrete_est_ndar_Interlaken</letterhead>
+    <name>Cotización Séptimo seguimiento</name>
+    <style>freeForm</style>
+    <subject>{!Quote.Primer_nombre_contacto__c} ¿Sigues buscando la mejor solución en montacargas? Estamos listos para apoyarte</subject>
+    <textOnly>Hola {!Quote.Primer_nombre_contacto__c},
+
+Espero que estés teniendo un excelente día. Quiero reiterarte que seguimos aquí para ayudarte con cualquier necesidad que tengas en equipos de manejo de materiales.
+
+En Interlaken Maquinaria, nuestro compromiso es ofrecerte soluciones que optimicen tu operación. Representamos con orgullo a HELI, la marca #1 en China y líder mundial en montacargas, y hemos sido reconocidos como el mejor distribuidor de HELI en América en varias ocasiones.
+
+¿Por qué elegirnos?
+
+Equipos de última generación, como montacargas eléctricos con baterías de litio sin mantenimiento, montacargas articulados y reach trucks para grandes alturas.
+Aditamentos especializados para operaciones específicas.
+Servicio postventa a nivel nacional, con técnicos capacitados y refacciones originales para maximizar la productividad de tu operación.
+Confianza de grandes empresas como La Costeña, Walmart, Liverpool, Chedraui y Biopappel, quienes han mejorado sus procesos con nuestras soluciones.
+
+¿Te gustaría revisar nuevamente nuestra propuesta o explorar nuevas opciones? Con gusto podemos agendar una llamada o visita para encontrar la mejor solución para ti.
+
+Gracias por tu tiempo y confianza. Estoy a tus órdenes para cualquier duda o comentario.
+
+Saludos,
+
+{!User.Firma__c}</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

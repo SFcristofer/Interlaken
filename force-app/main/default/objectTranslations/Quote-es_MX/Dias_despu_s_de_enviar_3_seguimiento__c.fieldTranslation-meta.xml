@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label><!-- Días después de enviar 3 seguimiento --></label>
+    <name>Dias_despu_s_de_enviar_3_seguimiento__c</name>
+</CustomFieldTranslation>

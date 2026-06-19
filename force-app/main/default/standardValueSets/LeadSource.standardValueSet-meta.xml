@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Evento de Cliente</fullName>
+        <default>false</default>
+        <label>Evento de Cliente</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo ANTAD y Alimentaria 2016</fullName>
+        <default>false</default>
+        <label>Expo ANTAD y Alimentaria 2016</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Foro 2016 (Camiones de pasajeros)</fullName>
+        <default>false</default>
+        <label>Expo Foro 2016 (Camiones de pasajeros)</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Hidráulica y Ferretera 2016</fullName>
+        <default>false</default>
+        <label>Expo Hidráulica y Ferretera 2016</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Nacional Ferretera 2018</fullName>
+        <default>false</default>
+        <label>Expo Nacional Ferretera 2018</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Pack 2015</fullName>
+        <default>false</default>
+        <label>Expo Pack 2015</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Pack 2016</fullName>
+        <default>false</default>
+        <label>Expo Pack 2016</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Wind Power 2016</fullName>
+        <default>false</default>
+        <label>Expo Wind Power 2016</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Koomkin</fullName>
+        <default>false</default>
+        <label>Koomkin</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Lista adquirida</fullName>
+        <default>false</default>
+        <label>Lista adquirida</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Llamada página WEB</fullName>
+        <default>false</default>
+        <label>Llamada página WEB</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Logistics Summit &amp; Expo 2016</fullName>
+        <default>false</default>
+        <label>Logistics Summit &amp; Expo 2016</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Logistics Summit &amp; Expo 2017</fullName>
+        <default>false</default>
+        <label>Logistics Summit &amp; Expo 2017</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Logistics Summit &amp; Expo 2018</fullName>
+        <default>false</default>
+        <label>Logistics Summit &amp; Expo 2018</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Logistics Summit &amp; Expo 2019</fullName>
+        <default>false</default>
+        <label>Logistics Summit &amp; Expo 2019</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Otro</fullName>
+        <default>false</default>
+        <label>Otro</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Página de internet</fullName>
+        <default>false</default>
+        <label>Página de internet</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Plastimagen 2016</fullName>
+        <default>false</default>
+        <label>Plastimagen 2016</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Publicidad</fullName>
+        <default>false</default>
+        <label>Publicidad</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Recomendacion</fullName>
+        <default>false</default>
+        <label>Recomendacion</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Referencia de empleado</fullName>
+        <default>false</default>
+        <label>Referencia de empleado</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Seminario en línea</fullName>
+        <default>false</default>
+        <label>Seminario en línea</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Socio</fullName>
+        <default>false</default>
+        <label>Socio</label>
+    </standardValue>
+    <standardValue>
+        <fullName>TLW2022</fullName>
+        <default>false</default>
+        <label>TLW2022</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Campaña masiva</fullName>
+        <default>false</default>
+        <label>Campaña masiva</label>
+    </standardValue>
+    <standardValue>
+        <fullName>FB</fullName>
+        <default>false</default>
+        <label>FB</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Instagram</fullName>
+        <default>false</default>
+        <label>Instagram</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Prospecto personal de vendedor</fullName>
+        <default>false</default>
+        <label>Prospecto personal de vendedor</label>
+    </standardValue>
+    <standardValue>
+        <fullName>EXPO TLW 2023</fullName>
+        <default>false</default>
+        <label>EXPO TLW 2023</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Whatsapp</fullName>
+        <default>false</default>
+        <label>Whatsapp</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo China Home Life 2023</fullName>
+        <default>false</default>
+        <label>Expo China Home Life 2023</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Contacto de Directivos</fullName>
+        <default>false</default>
+        <label>Contacto de Directivos</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Transporte y Logística 2024</fullName>
+        <default>false</default>
+        <label>Expo Transporte y Logística 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Manufactura 2024</fullName>
+        <default>false</default>
+        <label>Expo Manufactura 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo TLW 2024</fullName>
+        <default>false</default>
+        <label>Expo TLW 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Página Web &quot;helimontacargas.com.mx&quot;</fullName>
+        <default>false</default>
+        <label>Página Web &quot;helimontacargas.com.mx&quot;</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Página Web &quot;helimexico.com&quot;</fullName>
+        <default>false</default>
+        <label>Página Web &quot;helimexico.com&quot;</label>
+    </standardValue>
+    <standardValue>
+        <fullName>EXPO CIHAC 2023</fullName>
+        <default>false</default>
+        <label>EXPO CIHAC 2023</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Directorio de la Construcción y Decorativos</fullName>
+        <default>false</default>
+        <label>Directorio de la Construcción y Decorativos</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Empaque Norte 2024</fullName>
+        <default>false</default>
+        <label>Expo Empaque Norte 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expopack 2024</fullName>
+        <default>false</default>
+        <label>Expopack 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo eléctrica 2024</fullName>
+        <default>false</default>
+        <label>Expo eléctrica 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Campaña LinkedIn</fullName>
+        <default>false</default>
+        <label>Campaña LinkedIn</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Renta</fullName>
+        <default>false</default>
+        <label>Renta</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Campaña 2.5 ton Litio</fullName>
+        <default>false</default>
+        <label>Campaña 2.5 ton Litio</label>
+    </standardValue>
+    <standardValue>
+        <fullName>25 mil USD + Patín</fullName>
+        <default>false</default>
+        <label>25 mil USD + Patín</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo CIHAC 2024</fullName>
+        <default>false</default>
+        <label>Expo CIHAC 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Obra blanca 2024</fullName>
+        <default>false</default>
+        <label>Expo Obra blanca 2024</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Logistics Summit &amp; Expo 2025</fullName>
+        <default>false</default>
+        <label>Logistics Summit &amp; Expo 2025</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Naves y Parques Industriales 2025</fullName>
+        <default>false</default>
+        <label>Expo Naves y Parques Industriales 2025</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo Electrica 2025</fullName>
+        <default>false</default>
+        <label>Expo Electrica 2025</label>
+    </standardValue>
+    <standardValue>
+        <fullName>RECUPERADOS IA</fullName>
+        <default>false</default>
+        <label>RECUPERADOS IA</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo ABASTUR 2025</fullName>
+        <default>false</default>
+        <label>Expo ABASTUR 2025</label>
+    </standardValue>
+    <standardValue>
+        <fullName>EXPO CIHAC 2025</fullName>
+        <default>false</default>
+        <label>EXPO CIHAC 2025</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo ITM 2025</fullName>
+        <default>false</default>
+        <label>Expo ITM 2025</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Mercado Libre</fullName>
+        <default>false</default>
+        <label>Mercado Libre</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Campaña MSI</fullName>
+        <default>false</default>
+        <label>Campaña MSI</label>
+    </standardValue>
+    <standardValue>
+        <fullName>EXPO NACIONAL FERRETERA 2026</fullName>
+        <default>false</default>
+        <label>EXPO NACIONAL FERRETERA 2026</label>
+    </standardValue>
+    <standardValue>
+        <fullName>TLW EXPO 2026</fullName>
+        <default>false</default>
+        <label>TLW EXPO 2026</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Logistics World Summit &amp; Expo 2026</fullName>
+        <default>false</default>
+        <label>Logistics World Summit &amp; Expo 2026</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Interlaken Producto Estrella</fullName>
+        <default>false</default>
+        <label>Interlaken Producto Estrella</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Expo ANTAD 2026</fullName>
+        <default>false</default>
+        <label>Expo ANTAD 2026</label>
+    </standardValue>
+</StandardValueSet>

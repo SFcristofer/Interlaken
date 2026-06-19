@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RecordType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Venta</fullName>
+    <active>true</active>
+    <businessProcess>Ventas</businessProcess>
+    <label>Venta</label>
+    <picklistValues>
+        <picklist>Enviar_Correo__c</picklist>
+        <values>
+            <fullName>Exposición</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>LinkedIn</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>ForecastCategoryName</picklist>
+        <values>
+            <fullName>Best Case</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Closed</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Commit</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Omitted</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Pipeline</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>LeadSource</picklist>
+        <values>
+            <fullName>25 mil USD %2B Patín</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Campaña 2%2E5 ton Litio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Campaña LinkedIn</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Campaña masiva</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Contacto de Directivos</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Directorio de la Construcción y Decorativos</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EXPO CIHAC 2023</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>EXPO TLW 2023</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Evento de Cliente</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo ANTAD y Alimentaria 2016</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo CIHAC 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo China Home Life 2023</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Empaque Norte 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Foro 2016 %28Camiones de pasajeros%29</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Hidráulica y Ferretera 2016</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Manufactura 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Nacional Ferretera 2018</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Naves y Parques Industriales 2025</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Obra blanca 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Pack 2015</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Pack 2016</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo TLW 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Transporte y Logística 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo Wind Power 2016</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expo eléctrica 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Expopack 2024</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>FB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Instagram</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Koomkin</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Lista adquirida</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Llamada página WEB</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics Summit %26 Expo 2016</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics Summit %26 Expo 2017</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics Summit %26 Expo 2018</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics Summit %26 Expo 2019</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Logistics Summit %26 Expo 2025</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Otro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Plastimagen 2016</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Prospecto personal de vendedor</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Publicidad</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Página Web %22helimexico%2Ecom%22</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Página Web %22helimontacargas%2Ecom%2Emx%22</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Página de internet</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Recomendacion</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Referencia de empleado</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Renta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Seminario en línea</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Socio</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TLW EXPO 2026</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>TLW2022</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Whatsapp</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Loss_Reason__c</picklist>
+        <values>
+            <fullName>Compró con otra marca</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>El precio fue alto</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>No contamos con el equipo que necesita</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Otro</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sin decisión %2F respuesta</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Sin presupuesto</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Montacargas_de_inter_s__c</picklist>
+        <values>
+            <fullName>Combustión</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Eléctrico</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Potencial_de_negocio__c</picklist>
+        <values>
+            <fullName>Distribuidor %2F intermediario</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Importante</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Maestro tuercas</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Normal</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>VIP</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+    <picklistValues>
+        <picklist>Type</picklist>
+        <values>
+            <fullName>Empresa existente</fullName>
+            <default>false</default>
+        </values>
+        <values>
+            <fullName>Nueva empresa</fullName>
+            <default>false</default>
+        </values>
+    </picklistValues>
+</RecordType>

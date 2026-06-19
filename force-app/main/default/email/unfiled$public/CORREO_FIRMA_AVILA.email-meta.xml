@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>CORREO_FIRMA_AVILA</letterhead>
+    <name>CORREO_FIRMA_AVILA</name>
+    <style>formalLetter</style>
+    <subject>COTIZACIÓN {!Lead.Description}</subject>
+    <textOnly>Estimado Cliente
+{!Lead.Name}
+Espero que se encuentre muy bien. Es un placer atender su solicitud de cotización. Para su referencia, he adjuntado la cotización completa en formato PDF al final de este correo electrónico.
+Nos enorgullece ofrecerle maquinaria para manejo de materiales de la más alta calidad y confiabilidad, respaldados por nuestro compromiso de brindar un excelente servicio. Contamos con un amplio inventario de refacciones y mecánicos profesionales a nivel nacional. Nuestro equipo de expertos está listo para asistirlo en cualquier consulta adicional y asesorarlo en la elección del equipo que mejor se adapte a sus necesidades.
+¡Esperamos poder trabajar juntos y satisfacer sus necesidades de manejo de materiales!
+Quedo a la espera de sus comentarios y aprobación para proceder con el pedido.
+Atentamente,
+Ing. Fernando A. Ávila Castillo</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

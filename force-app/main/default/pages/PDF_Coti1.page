@@ -1,0 +1,597 @@
+<apex:page standardController="Quote" extensions="GetdataCls" renderAs="pdf" showHeader="false" standardStylesheets="false" applyBodyTag="false" applyHtmlTag="false">
+<html>
+<head>
+    <style type="text/css" media = "print">
+    @page {
+          margin: 5cm 0.7cm 1.5cm 0.7cm;
+          padding-top: 0px;
+          
+          @top-center {
+              content: element(header);
+          }
+          @bottom-center {
+            content: element(footer);
+          }
+
+      }
+        content {
+          width: 100%; 
+        }
+       
+        div.header {
+            display: block;
+            padding: 5px;
+            position: running(header);
+            margin-top: 1cm;
+            margin-left: 3px;
+        }
+
+       div.footer {
+        display: block;
+        padding: 0px;
+        position: running(footer);
+         }
+         .pagenumber:before {
+        content: counter(page);
+        }
+        .pagecount:before {
+        content: counter(pages);
+        }
+
+        .image-header{
+            width:140px ; 
+            height: 85px;
+            margin-left: 133px
+        }
+        .imagen-header2{
+            width:210px ; 
+            height: 85px;
+            margin-left: 55px;
+            
+        }
+        .table {
+          display: table;
+          table-layout: fixed;
+          border-collapse: collapse;
+        } 
+        tr {
+        page-break-inside: avoid; 
+        }
+
+        thead {
+            display: table-header-group; 
+        }
+        .col {
+          display: table-cell;
+        }
+        .pl{
+            padding-left: 15px ; 
+        }
+        .pr{
+            padding-right: 10%;
+        }
+       
+        .txalleft{
+            text-align: left;
+        }
+        .pd{
+            padding: 3px;
+        }
+        .labelnormal{
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+            font-size: 8PT;
+            text-align: left
+        }
+        .label{
+            font-family: Arial, Helvetica, sans-serif;
+            color: black;
+            font-weight: bold;
+            font-size: 8PT;
+            text-align: left;
+        }
+        .labelblanco{
+            
+            color: white;
+            font-size: 7PT;
+            font-weight: bold;
+        }
+        .mt{
+            margin-top: 5px;
+        }
+
+        .txtAlignCenter {
+          text-align: center;
+         }
+    
+        .titulo-cotizacion {
+            
+            font-family: Arial, Helvetica, sans-serif;
+            width: 100%; 
+            font-size: 14pt;
+            font-weight: bold;
+        }
+        .fontext {
+            font-size: 14pt;
+            color: #3e82ff;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            margin-top: -25px;
+            margin-left: 55px;
+        }
+        .tablaproductos{
+            text-align: center;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 6pt;
+            font-weight: bold
+            
+        }
+        .Productos{
+            background: white;
+            color: black;
+            text-align: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 6px; 
+            padding: 2px;
+            
+        }
+        .reset-tag {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box
+      }
+      .lb-titulo{
+        font-size: 8pt;
+      }
+      .condgene{
+        background: white;
+            color: black;
+            text-align: left;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 6px;
+            font-weight: bold;
+            broder: 2px;
+      }
+
+        .imagenfot{
+            width: 640px;
+            height: 116px;
+            padding: 0px;
+            margin-top: 10px;
+        }
+        .tablefinal {
+            display: flex;
+            align-items: stretch;
+        }
+        th, td { 
+        padding: 8px 12px;
+        text-align: center;
+        }
+        .brr{
+            border-top: 2px solid #B0112A;
+        }
+        .btb{
+            border-top: 1px solid black; 
+            border-bottom: 1px solid black; 
+        }
+        .brl{
+            border-left: 1px solid black; 
+            border-right: 1px solid black; 
+        }
+
+        h2 {
+            position: relative;
+            text-align: center;
+            margin: 0;
+            font-size: 9pt;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.5; 
+            border: none; 
+        }
+
+        h2:before,
+        h2:after {
+            content: '';
+            position: absolute;
+            top: 50%; 
+            width: 45%; 
+            height: 1px; 
+            background: #B0112A;
+        }
+
+        h2:before {
+            left: 0; 
+        }
+
+        h2:after {
+            right: 0;
+        }
+
+        h2 span {
+            background: #fff;
+            padding: 0 5px; 
+            position: relative; 
+            z-index: 1; 
+        }
+
+        .rich-text img {
+            
+            width: 100px;
+            height: 100px;  
+        
+        }
+
+
+    </style>
+
+</head>
+  <!-- header -->
+    <div class="header" >
+        <div class="table">
+            <div class="col labelnormal" style="width:100%; text-align:left;">
+                <div>Pag. <span class="pagenumber"/> de <span class="pagecount"/></div>
+            </div>
+            <div class="col labelnormal" style="width:100%; text-align:right;">
+                <div>{!quote.QuoteNumber}</div>
+            </div>
+        </div>
+        <div class="table">
+            <div class="col" style="width:50%" >
+                <apex:image id="image-header" url="{!$Resource.Interlaken_logo}?ver=1" styleClass="image-header" />
+            </div>
+            <div class="col">
+                <apex:image id="image-header2" url="{!$Resource.Heli_Logo}?ver=1" styleClass="imagen-header2"/>
+            </div>
+        </div>
+    </div>
+
+
+     <!-- footer -->
+     <div class="footer" >
+        <h2 ><span>www.helimexico.com</span></h2>
+   </div>
+
+    <!-- content -->
+    <div class="content">
+        <div class="table">
+            <div class="col" >
+                <div class="titulo-cotizacion" >
+                    <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Venta'}" value="Cotización" />
+                    <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}" value="Cotización de Renta" />
+                </div>
+           </div>
+            <div class="col">
+                <div class="label" style="text-align:right">
+                    <apex:outputText value="{!DAY(DATEVALUE(NOW()))}  {!CASE(MONTH(DATEVALUE(NOW())), 
+                    1, 'Enero', 
+                    2, 'Febrero', 
+                    3, 'Marzo', 
+                    4, 'Abril', 
+                    5, 'Mayo', 
+                    6, 'Junio', 
+                    7, 'Julio', 
+                    8, 'Agosto', 
+                    9, 'Septiembre', 
+                    10, 'Octubre', 
+                    11, 'Noviembre', 
+                    12, 'Diciembre', 
+                    '-')}  {!YEAR(DATEVALUE(NOW()))}" />
+                    </div>
+            </div>
+         </div>
+         <div class="table" style="margin-top:2px">
+             <div class="col" style="width:45%">
+                 <div class="titulo-cotizacion">Interlaken Maquinaria S.A. de C.V.</div>
+             </div>
+             <div class="col" style="width:6%">
+                 <div class="label">Asesor:</div> 
+             </div>
+ 
+             <div class="col">
+                 <div class="labelnormal"> <apex:outputText value="{!quote.Owner.Name}"/></div>
+             </div>
+             
+             <div class="col">
+                 <div class="label">Atención a: </div>
+             </div>
+         </div>
+         <div class="table" style="margin-top:5px">
+             <div class="col" style="width:45%">
+                 <div class="labelnormal">Av. Central No 7-A, Bodega 26, Col. Tequesquinahuac, <br></br>
+                     Tlalnepantla de Baz, Estado de Mexico, C.P. 54030</div>
+             </div>
+             <div class="col" style="width:6%; align-items: center;" >
+                 <div class="label">Correo: </div>
+            </div>
+            <div class="col">
+             <div class="labelnormal"> <apex:outputText value="{!quote.Owner.Email}"/></div> 
+             </div>
+ 
+             <div class="col">
+                 <div class="labelnormal"> <apex:outputText value="{!quote.Contact.Name}"/></div> 
+             </div>
+          </div>
+ 
+          <div class="table" style="margin-top:5px"> 
+             <div class="col" style="width:45%">
+                 <div class="labelnormal">Teléfono Corporativo: 55 9035 6953</div>
+             </div>
+             <div class="col" style="width:3%; align-items: center;" >
+                 <div class="label">Cel: </div>
+            </div>
+            <div class="col" style="width:207px">
+             <div class="labelnormal"> <apex:outputText value="{!quote.Account.Owner.MobilePhone}"/></div> 
+             </div>
+ 
+             <div class="col">
+                 <div class="labelnormal"><apex:outputText value="{!quote.Account.Name}"/></div> 
+             </div>
+          </div>
+        <div>
+            <table class="tablaproductos table " style="margin-top:10px;">
+              <thead>
+                <tr class="lb-titulo">
+                  <th  class="brr" style="width:1%"> </th>
+                  <th  class="brr" style="width:8%;">Modelo</th>
+                  <th  class="brr" style="width:12%; text-align:center">Foto</th>
+                  <th  class="brr" style="width:7%">Capacidad de Carga (kg)</th>
+                  <th  class="brr" style="width:8%">Tipo Mástil / Altura de Carga (mts.)</th>
+                  <th  class="brr" style="width:16%">Descripción</th>
+                  <th  class="brr" style="width:7%">Tiempo de Entrega</th>
+                  <th  class="brr" style="width:3%">Piezas</th>
+                    <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}">
+                        <th class="brr" style="width:9%">Precio Unitario Mensual de Renta ({!quote.Opportunity.CurrencyIsoCode})</th>
+                        <th class="brr" style="width:15%">Dirección</th>
+                        <th class="brr" style="width:9%">Precio Mensual Total de Renta ({!quote.Opportunity.CurrencyIsoCode})</th>
+                    </apex:outputText>
+                    <apex:outputText rendered="{!quote.Opportunity.RecordType.Name != 'Renta'}">
+                        <th class="brr" style="width:9%">Precio Unitario ({!quote.Opportunity.CurrencyIsoCode})</th>
+                        <apex:outputText rendered="{!quote.Int_MostrarDescuento__c == 'Si'}">
+                            <th class="brr" style="width:5%">Descuento</th>
+                        </apex:outputText>
+                        <th class="brr" style="width:9%">Precio Total ({!quote.Opportunity.CurrencyIsoCode})</th>
+                    </apex:outputText>
+                </tr>
+                
+              </thead>
+              <tbody  style="margin: 0; padding: 0;" >
+                <apex:repeat var="n" value="{!quote.QuoteLineItems}" id="repeat" >
+                    <tr >
+
+                        <td class="tablaproductos btb brl" style="padding:2px;">
+                            {!consecutivoLetrasMap[n.Id]}
+                        </td>
+
+                        <td class="pd btb">
+                            {!IF(ISBLANK(n.Int_Ajustar_Nombre__c), n.Product2.Name, n.Int_Ajustar_Nombre__c)}
+                          </td>
+
+                        <td class="rich-text img btb ">
+                               <apex:image url="{!n.Product2.Imagen_del_producto__c}"/>
+                                 <!--<apex:image url="{!URLFOR($Resource.ImpagenesPrueba,'patincuadra.png')}?ver=1"></apex:image> -->
+                            
+                        </td>
+
+                        <!-- <td class="pd btb pl pr">{!n.Product2.Capacidad_de_Carga_KG__c}</td> -->
+                        <td class="pd btb">
+                            {!IF(ISBLANK(n.Int_Ajustar_capacidad_de_carga__c), n.Product2.Capacidad_de_Carga_KG__c, n.Int_Ajustar_capacidad_de_carga__c)}
+                          </td>
+
+                        <td class="pd btb pl pr">
+                            {!IF(ISBLANK(n.Int_Ajustar_altura__c), n.Product2.Int_OtraAlturaMastil__c, n.Int_Ajustar_altura__c)}
+                        </td>
+
+                        <td class="pd btb pl pr" style="padding:5px">
+                            <apex:outputText value="{!IF(ISBLANK(n.Descripci_n__c), n.Product2.Description, n.Descripci_n__c)}" 
+                            escape="false" />
+                        </td>
+                        
+
+                        <td class="pd btb brl pl pr">{!n.Int_Tiempo_de_entrega__c}</td>
+
+                        <td class="pd btb brl">{!FLOOR(n.Quantity)}</td>
+
+                        <td class="pd btb brl " style="color: #0100fe;">
+                            {!quote.Opportunity.CurrencyIsoCode} <apex:outputText value="{0, number, ###,###,##0}">
+                                <apex:param value="{!n.UnitPrice}" />
+                                </apex:outputText>
+                        </td>
+
+                        <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}">
+                            <td class="pd btb brl" style="font-size:7pt; color: #000000; word-wrap: break-word; text-align: left;">
+                                {!n.Direccion__c}
+                            </td>
+                        </apex:outputText>
+                        <apex:outputText rendered="{!quote.Opportunity.RecordType.Name != 'Renta'}">
+                            <apex:outputText rendered="{!quote.Int_MostrarDescuento__c == 'Si'}">
+                                <td class="pd btb brl" style="color: #0100fe;">
+                                    {!IF(
+                                        ISBLANK(n.Discount) || n.Discount == 0, 
+                                        'N/A',
+                                        TEXT(FLOOR(n.Discount)) + '%'
+                                    )}
+                                </td>
+                            </apex:outputText>
+                        </apex:outputText>
+                        
+                        
+                        <td class="pd btb brl" style="color: #0100fe;">
+                            {!quote.Opportunity.CurrencyIsoCode} <apex:outputText value="{0, number, ###,###,##0}">
+                                <apex:param value="{!n.TotalPrice}" />
+                                </apex:outputText>
+                                </td>
+                    </tr>
+                </apex:repeat>
+              
+                <!-- Complementos -->
+                <apex:variable var="index" value="{!0}" />
+                 <apex:repeat var="n" value="{!quote.Complementos_adicionales__r}"> 
+                    <apex:variable var="index" value="{!index + 1}" /> 
+                    <tr> 
+                        <td class="tablaproductos btb brl" style="padding:2px;"> 
+                            C{!index}
+                        </td>
+
+                        <td class="pd btb">{!n.Name}</td>
+
+                        <td class="pd btb pl pr rich-text img">
+                                <apex:outputField value="{!n.Imagen__c}" />
+                                <!--<apex:image url="{!URLFOR($Resource.ImpagenesPrueba,'patinlargo.png')}?ver=1"></apex:image>-->
+                        </td>
+
+                        <td class="pd btb pl pr">
+                            {!n.Int_CapacidadCarga_KG__c}
+                        </td>
+
+                        <td class="pd btb pl pr">
+                            N/A
+                        </td>
+
+                        <td class="pd btb">{!n.Descripci_n__c}</td>
+
+                        <td class="pd btb pl pr brl">
+                            {!n.Ink_TiempoEntrega__c}
+                        </td>
+
+                        <td class="pd btb brl">{!n.Cantidad__c}</td>
+
+                        <td class="pd btb brl" style="color: #0100fe;">
+                            {!quote.Opportunity.CurrencyIsoCode} <apex:outputText value="{0, number, ###,###,##0}">
+                                <apex:param value="{!n.Precio_venta__c}" />
+                                </apex:outputText>
+                            </td>
+
+                        <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}">
+                            <td class="pd btb pl pr brl">N/A</td>
+                        </apex:outputText>
+                        <apex:outputText rendered="{!quote.Opportunity.RecordType.Name != 'Renta'}">
+                            <apex:outputText rendered="{!quote.Int_MostrarDescuento__c == 'Si'}">
+                                <td class="pd btb pl pr brl" style="color: #0100fe;">
+                                    {!IF(ISBLANK(n.Descuento__c) || n.Descuento__c == 0, 'N/A', TEXT(FLOOR(n.Descuento__c)) + '%')}
+                                </td>
+                            </apex:outputText>
+                        </apex:outputText>
+                       
+
+                        <td class="pd btb brl" style="color: #0100fe;">
+                            {!quote.Opportunity.CurrencyIsoCode} <apex:outputText value="{0, number, ###,###,##0}">
+                                <apex:param value="{!n.Total__c}" />
+                                </apex:outputText>
+                            </td>
+
+                    </tr>
+                </apex:repeat>
+                <apex:outputPanel layout="none" rendered="{!quote.Mostrar_Totales__c == 'Si'}">
+                    <tr class="btb">
+                        <td 
+                        colspan="{!IF(AND(quote.Opportunity.RecordType.Name != 'Renta', quote.Int_MostrarDescuento__c == 'No'), 4, 5)}" 
+                        class="tablaproductos btb" 
+                        style="border-left: 1px solid black">
+
+                        </td>
+                
+                        <!-- Descuento (solo Venta) -->
+                     
+                            <td class="pd btb pl pr " style="font-weight:bold;text-align:right;">
+                                <apex:outputPanel layout="none" rendered="{!AND(quote.Ver_al_final__c == 'Ambos', quote.Opportunity.RecordType.Name != 'Renta')}">
+                                    Descuento:
+                                </apex:outputPanel>
+                            </td>
+                            <td class="pd btb pl pr " style="font-weight:bold; color: #0100fe;">
+                                <apex:outputPanel layout="none" rendered="{!AND(quote.Ver_al_final__c == 'Ambos', quote.Opportunity.RecordType.Name != 'Renta')}">
+                                    {!IF(
+                                        ISBLANK(quote.Discount) || quote.Discount == 0, 
+                                        'N/A', 
+                                        TEXT(FLOOR(quote.Discount)) + '%'
+                                    )}
+                                </apex:outputPanel>
+                                
+                            </td>
+                            <td class="pd btb pl pr " style="font-weight:bold;">
+                                <apex:outputPanel layout="none" rendered="{!quote.Ver_al_final__c == 'Ambos'}">
+                                    Subtotal:
+                                </apex:outputPanel>
+                            </td>
+                            <td class="pd btb " style="color: #0100fe; font-weight:bold;">
+                                <apex:outputPanel layout="none" rendered="{!quote.Ver_al_final__c == 'Ambos'}">
+                                    {!quote.Opportunity.CurrencyIsoCode} <apex:outputText value="{0, number, ###,###,##0}">
+                                        <apex:param value="{!quote.Subtotal}" />
+                                        </apex:outputText>
+                                </apex:outputPanel>
+                            </td>
+                           
+                
+                        <!-- Total -->
+                        
+                            <td class="btb" style="font-weight:bold;text-align:right;margin-left:-5px">
+                                <apex:outputPanel layout="none" rendered="{!OR(quote.Ver_al_final__c == 'Total', quote.Ver_al_final__c == 'Ambos')}">
+                                    Total:
+                                </apex:outputPanel>
+                                <apex:outputPanel layout="none" rendered="{!AND(quote.Ver_al_final__c == 'Descuento', quote.Opportunity.RecordType.Name != 'Renta')}">
+                                    Descuento:
+                                </apex:outputPanel>
+                            </td>
+                            <td class="pd btb " style="color: #0100fe; font-weight:bold; border-right: 1px solid black;">
+                                <apex:outputPanel layout="none" rendered="{!OR(quote.Ver_al_final__c == 'Total', quote.Ver_al_final__c == 'Ambos')}">
+                                    {!quote.Opportunity.CurrencyIsoCode} <apex:outputText value="{0, number, ###,###,##0}">
+                                        <apex:param value="{!quote.GrandTotal}" />
+                                        </apex:outputText>
+                                </apex:outputPanel>
+                                <apex:outputPanel layout="none" rendered="{!AND(quote.Ver_al_final__c == 'Descuento', quote.Opportunity.RecordType.Name != 'Renta')}">
+                                    {!IF(
+                                        ISBLANK(quote.Discount) || quote.Discount == 0, 
+                                        'N/A', 
+                                        TEXT(FLOOR(quote.Discount)) + '%'
+                                    )}
+                                </apex:outputPanel>
+                                
+                            </td>
+                    </tr>
+                </apex:outputPanel>
+                
+              </tbody>
+
+            </table>
+            <div class="titulo-cotizacion" style="margin-bottom:-9px; margin-top: 10px ">Condiciones</div>
+            <div class="labelnormal">
+                 <ul style="margin-left:10px; margin-bottom:5px">
+                    <apex:repeat value="{!condicionesGeneralesList}" var="condicion">
+                        <li>{!condicion}</li>
+                    </apex:repeat>
+                 </ul>
+                 <div class="tablefinal mt">
+                    <div class="col" style="width:80%;">
+                        <div ><apex:image url="{!$Resource.Banner_Heli}?ver=1" styleClass="imagenfot"></apex:image></div>
+                    </div>
+                    <div class="col" style="width:70%;">
+                        <div ><apex:image url="{!$Resource.QR_Interlaken}?ver=1" style="width:116px; height:116px; margin-left:5px"></apex:image></div>
+                    </div>
+                </div>
+                 <div class="table mt" style="text-align:center">
+                    <div class="col">
+                        <div ><apex:image url="{!URLFOR($Resource.ImagenesPDF,'esr.png')}?ver=1" style="width:99px; height:50px"></apex:image></div>
+                    </div>
+                    <div class="col">
+                        <div ><apex:image url="{!URLFOR($Resource.ImagenesPDF,'amdm.png')}?ver=1" style="width:50px; height:50px"></apex:image></div>
+                    </div>
+                    <div class="col">
+                        <div ><apex:image url="{!URLFOR($Resource.ImagenesPDF,'duns.png')}?ver=1" style="width:56px; height:50px"></apex:image></div>
+                    </div>
+                    <div class="col">
+                        <div ><apex:image url="{!URLFOR($Resource.ImagenesPDF,'DC3.png')}?ver=1" style="width:73px; height:50px"></apex:image></div>
+                    </div>
+                    <div class="col">
+                        <div ><apex:image url="{!URLFOR($Resource.ImagenesPDF,'intertek.png')}?ver=1" style="width:106px; height:40px"></apex:image></div>
+                    </div>
+                    <div class="col">
+                        <div ><apex:image url="{!URLFOR($Resource.ImagenesPDF,'repsei.png')}?ver=1" style="width:72px; height:50px"></apex:image></div>
+                    </div>
+                 </div>
+            </div>
+         
+          </div>
+         
+    </div>
+
+    
+</html>
+</apex:page>

@@ -1,0 +1,19 @@
+<span style="font-size:9.5pt;"><span style="font-family:arial;"><span style="color:#222222;">Apreciable {!Lead.FirstName}</span></span></span><span style="font-family:arial;"><span style="color:#222222;"><span style="font-size:9.5pt;">:</span></span></span><br />
+&nbsp;<br />
+<span style="color:#222222;"><span style="font-family:arial;"><span style="font-size:9.5pt;">[Ingrese su texto aqu&iacute;]</span></span></span><br />
+&nbsp;<br />
+<span style="color:#222222;"><span style="font-family:arial;"><span style="font-size:9.5pt;">Saludos,</span></span></span><br clear="all" />
+<br />
+<span style="color:#222222;"><span style="font-family:arial;"><span style="font-size:9.5pt;"><img align="left" alt="" border="0" src="https://c.na30.content.force.com/servlet/servlet.ImageServer?id=01536000000Fsaq&amp;oid=00DVD00000EBXmz" />&nbsp;</span></span></span><br />
+<br />
+<br />
+<br />
+<br />
+<span style="font-family:tahoma;"><span style="color:#222222;"><span style="font-size:13.3333px;"><strong>{!User.Name}</strong></span></span></span><br />
+<span style="font-family:tahoma;"><span style="color:#222222;"><span style="font-size:13.3333px;"><strong><u>{!User.Title}</u></strong></span></span></span><br />
+&nbsp;<br />
+<span style="font-family:tahoma;"><span style="color:#222222;"><span style="font-size:13.3333px;"><strong>{!User.CompanyName}</strong></span></span></span><br />
+<strong style="color:rgb(0, 0, 0);font-family:arial;font-size:12pt;"><span style="color:#222222;"><span style="font-family:tahoma;"><span style="font-size:10pt;">Tel. Oficina&nbsp;</span></span></span></strong><span style="font-family:tahoma;"><span style="color:#222222;"><span style="font-size:13.3333px;"><strong>{!User.Phone}</strong></span></span></span><br />
+<strong style="color:rgb(0, 0, 0);font-family:arial;font-size:12pt;"><span style="color:#222222;"><span style="font-family:tahoma;"><span style="font-size:10pt;">Celular&nbsp;</span></span></span></strong><span style="font-family:tahoma;"><span style="color:#222222;"><span style="font-size:13.3333px;"><strong>{!User.MobilePhone}</strong></span></span></span><br />
+<span style="font-family:tahoma;"><span style="color:#222222;"><span style="font-size:13.3333px;"><strong><img align="left" alt="" border="0" src="https://c.na30.content.force.com/servlet/servlet.ImageServer?id=01536000000Fsaq&amp;oid=00DVD00000EBXmz" /></strong></span></span></span><br />
+&nbsp;

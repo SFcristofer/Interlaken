@@ -1,0 +1,221 @@
+<template>
+    <section role="dialog" tabindex="-1" class="slds-modal slds-fade-in-open slds-modal_large">
+        <div class="slds-modal__container">
+
+            <header class="slds-modal__header">
+                <button
+                    class="slds-button slds-button_icon slds-modal__close slds-button_icon-inverse"
+                    title="Cerrar"
+                    onclick={handleClose}
+                >
+                    <lightning-icon icon-name="utility:close" size="small" variant="inverse"></lightning-icon>
+                    <span class="slds-assistive-text">Cerrar</span>
+                </button>
+                <h2 class="slds-text-heading_medium slds-hyphenate">Agregar productos renta</h2>
+            </header>
+
+            <div class="slds-modal__content slds-p-around_medium">
+
+                <!-- PASO 1: Seleccionar Pricebook (solo si la Quote no tiene uno asignado) -->
+                <template lwc:if={showPricebookStep}>
+                    <template lwc:if={isLoadingPricebooks}>
+                        <div style="position: relative; height: 3rem;">
+                            <lightning-spinner alternative-text="Cargando listas de precios" size="small"></lightning-spinner>
+                        </div>
+                    </template>
+                    <template lwc:else>
+                        <p class="slds-m-bottom_small">Selecciona una lista de precios para esta cotización:</p>
+                        <lightning-combobox
+                            label="Lista de Precios"
+                            placeholder="-- Seleccionar --"
+                            options={pricebookOptions}
+                            value={selectedPricebookId}
+                            onchange={handlePricebookChange}
+                        ></lightning-combobox>
+                    </template>
+                </template>
+
+                <!-- PASO 2: Búsqueda y selección de productos -->
+                <template lwc:if={showProductStep}>
+                    <lightning-input
+                        type="search"
+                        label="Buscar producto"
+                        placeholder="Nombre o código del producto"
+                        value={searchTerm}
+                        onchange={handleSearchChange}
+                    ></lightning-input>
+
+                    <template lwc:if={isSearching}>
+                        <div style="position: relative; height: 3rem;" class="slds-m-top_small">
+                            <lightning-spinner alternative-text="Buscando" size="small"></lightning-spinner>
+                        </div>
+                    </template>
+
+                    <template lwc:if={hasSearchResults}>
+                        <div class="slds-m-top_small slds-scrollable_y" style="max-height: 220px;">
+                            <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                                <thead>
+                                    <tr class="slds-line-height_reset">
+                                        <th style="width:3rem;"></th>
+                                        <th>Producto</th>
+                                        <th>Precio de Lista</th>
+                                        <th>Tiempo de Entrega</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <template for:each={searchResults} for:item="prod">
+                                        <tr key={prod.pricebookEntryId}>
+                                            <td>
+                                                <lightning-input
+                                                    type="checkbox"
+                                                    data-id={prod.pricebookEntryId}
+                                                    checked={prod.selected}
+                                                    onchange={handleToggleSelect}
+                                                ></lightning-input>
+                                            </td>
+                                            <td>{prod.productName}</td>
+                                            <td>
+                                                <lightning-formatted-number
+                                                    value={prod.listPrice}
+                                                    format-style="currency"
+                                                ></lightning-formatted-number>
+                                            </td>
+                                            <td>{prod.tiempoEntrega}</td>
+                                        </tr>
+                                    </template>
+                                </tbody>
+                            </table>
+                        </div>
+                    </template>
+
+                    <template lwc:if={hasSelectedLines}>
+                        <h3 class="slds-text-heading_small slds-m-top_large slds-m-bottom_small">
+                            Productos seleccionados
+                        </h3>
+                        <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                            <thead>
+                                <tr class="slds-line-height_reset">
+                                    <th>Producto</th>
+                                    <th style="width:9rem;">Precio de Lista</th>
+                                    <th style="width:9rem;">Precio de renta</th>
+                                    <th style="width:7rem;">Unidades</th>
+                                    <th style="width:9rem;">Tiempo de Entrega</th>
+                                    <th style="width:10rem;">Dirección</th>
+                                    <th style="width:7rem;">Mensualidades</th>
+                                    <th style="width:9rem;">Precio de renta total</th>
+                                    <th style="width:3rem;"></th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <template for:each={selectedLines} for:item="line">
+                                    <tr key={line.pricebookEntryId}>
+                                        <td>{line.productName}</td>
+                                        <td>
+                                            <lightning-formatted-number
+                                                value={line.listPrice}
+                                                format-style="currency"
+                                            ></lightning-formatted-number>
+                                        </td>
+                                        <td>
+                                            <lightning-input
+                                                type="number"
+                                                step="0.01"
+                                                variant="label-hidden"
+                                                value={line.capturedPrice}
+                                                data-id={line.pricebookEntryId}
+                                                data-field="capturedPrice"
+                                                onchange={handleLineChange}
+                                            ></lightning-input>
+                                        </td>
+                                        <td>
+                                            <lightning-input
+                                                type="number"
+                                                step="1"
+                                                min="1"
+                                                variant="label-hidden"
+                                                value={line.quantity}
+                                                data-id={line.pricebookEntryId}
+                                                data-field="quantity"
+                                                onchange={handleLineChange}
+                                            ></lightning-input>
+                                        </td>
+                                        <td>
+                                            <lightning-input
+                                                type="text"
+                                                variant="label-hidden"
+                                                value={line.tiempoEntrega}
+                                                data-id={line.pricebookEntryId}
+                                                data-field="tiempoEntrega"
+                                                onchange={handleLineChange}
+                                            ></lightning-input>
+                                        </td>
+                                        <td>
+                                            <lightning-input
+                                                type="text"
+                                                variant="label-hidden"
+                                                value={line.direccion}
+                                                data-id={line.pricebookEntryId}
+                                                data-field="direccion"
+                                                onchange={handleLineChange}
+                                            ></lightning-input>
+                                        </td>
+                                        <td>
+                                            <lightning-input
+                                                type="number"
+                                                step="any"
+                                                variant="label-hidden"
+                                                value={line.factor}
+                                                data-id={line.pricebookEntryId}
+                                                data-field="factor"
+                                                onchange={handleLineChange}
+                                            ></lightning-input>
+                                        </td>
+                                        <td>
+                                            <lightning-formatted-number
+                                                value={line.totalPrice}
+                                                format-style="currency"
+                                            ></lightning-formatted-number>
+                                        </td>
+                                        <td>
+                                            <lightning-button-icon
+                                                icon-name="utility:delete"
+                                                variant="bare"
+                                                data-id={line.pricebookEntryId}
+                                                onclick={handleRemoveLine}
+                                                alternative-text="Eliminar"
+                                            ></lightning-button-icon>
+                                        </td>
+                                    </tr>
+                                </template>
+                            </tbody>
+                        </table>
+                    </template>
+                </template>
+
+            </div>
+
+            <footer class="slds-modal__footer">
+                <lightning-button label="Cancelar" onclick={handleClose}></lightning-button>
+                <template lwc:if={showPricebookStep}>
+                    <lightning-button
+                        label="Siguiente"
+                        variant="brand"
+                        class="slds-m-left_x-small"
+                        disabled={isPricebookNextDisabled}
+                        onclick={handlePricebookNext}
+                    ></lightning-button>
+                </template>
+                <template lwc:if={showProductStep}>
+                    <lightning-button
+                        label="Guardar"
+                        variant="brand"
+                        class="slds-m-left_x-small"
+                        disabled={isSaveDisabled}
+                        onclick={handleSave}
+                    ></lightning-button>
+                </template>
+            </footer>
+        </div>
+    </section>
+    <div class="slds-backdrop slds-backdrop_open"></div>
+</template>

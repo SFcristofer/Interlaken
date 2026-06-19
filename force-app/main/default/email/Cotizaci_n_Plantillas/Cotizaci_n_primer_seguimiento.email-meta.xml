@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Membrete_est_ndar_Interlaken</letterhead>
+    <name>Cotización primer seguimiento</name>
+    <style>freeForm</style>
+    <subject>Cotización primer seguimiento</subject>
+    <textOnly>Estimado/a {!Quote.Nombre_del_cliente__c},
+
+Espero que este mensaje le encuentre muy bien. Me permito seguir en contacto respecto a la cotización que le enviamos hace unos días sobre nuestros montacargas.
+
+Quisiera saber si tuvo la oportunidad de revisar la propuesta, o si existe alguna duda o detalle que podamos ajustar para adaptarnos mejor a sus necesidades. Estamos aquí para apoyarle en todo el proceso y garantizarle una solución que impulse su operación.
+
+Recuerde que nuestras principales ventajas incluyen:
+
+Servicio posventa a nivel nacional para garantizar la óptima operación de sus equipos.
+Refacciones disponibles en México con respaldo directo de fábrica y tiempos de respuesta rápidos.
+Inventario amplio de montacargas y equipos para entrega inmediata con configuraciones adaptables a distintas operaciones.
+
+Será un gusto agendar una llamada o reunión para resolver cualquier inquietud. Quedo al pendiente de sus comentarios.
+
+Saludos.</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

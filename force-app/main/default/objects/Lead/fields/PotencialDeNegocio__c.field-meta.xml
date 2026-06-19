@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>PotencialDeNegocio__c</fullName>
+    <label>Potencial de negocio</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>VIP</fullName>
+                <default>false</default>
+                <label>VIP</label>
+            </value>
+            <value>
+                <fullName>Importante</fullName>
+                <default>false</default>
+                <label>Importante</label>
+            </value>
+            <value>
+                <fullName>Normal</fullName>
+                <default>false</default>
+                <label>Normal</label>
+            </value>
+            <value>
+                <fullName>Maestro tuercas</fullName>
+                <default>false</default>
+                <label>Maestro tuercas</label>
+            </value>
+            <value>
+                <fullName>Distribuidor / intermediario</fullName>
+                <default>false</default>
+                <label>Distribuidor / intermediario</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

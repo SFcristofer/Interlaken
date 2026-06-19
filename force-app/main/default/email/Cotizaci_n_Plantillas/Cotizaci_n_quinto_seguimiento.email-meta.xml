@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Membrete_est_ndar_Interlaken</letterhead>
+    <name>Cotización quinto seguimiento</name>
+    <style>freeForm</style>
+    <subject>{!Quote.Primer_nombre_contacto__c} ¡Te presento las novedades de los montacargas y equipos HELI para optimizar tus operaciones!</subject>
+    <textOnly>Hola {!Quote.Primer_nombre_contacto__c},
+
+Espero que estés muy bien. Han pasado algunos meses desde que compartí contigo nuestra propuesta, y quiero aprovechar este momento para recordarte que sigo aquí, listo/a para apoyarte en cualquier necesidad que tengas en tus operaciones logísticas.
+
+En Interlaken Maquinaria, estamos comprometidos en ofrecer soluciones que realmente aporten valor a tu operación. Me encantaría saber si hay algo que podamos ajustar en la propuesta, resolver cualquier duda que haya surgido o incluso coordinar una visita técnica para entender mejor tus necesidades.
+
+Novedades que podrían interesarte:
+
+
+
+Reconocimiento a la Excelencia: Fuimos nuevamente reconocidos como el mejor distribuidor de HELI en América, una muestra de nuestro compromiso con la calidad y el servicio.
+Más opciones, más soluciones: Hemos ampliado nuestro portafolio con montacargas articulados, minicargadores, plataformas elevadoras y reach trucks de gran altura — todo listo para optimizar tus procesos.
+Casos de éxito que hablan por sí mismos: Empresas como BMW, Honda, Volaris y Aeroméxico confían en nosotros para mantener sus operaciones en marcha con equipos confiables y servicio de primera.
+
+Si tienes algún proyecto en mente o simplemente quieres conocer mejor estas opciones, estoy aquí para ti. Y si en este momento el proyecto ha quedado en pausa, no te preocupes, seguiremos a tus órdenes para cuando sea el momento adecuado.
+
+Gracias por tu tiempo y confianza. Quedo a la espera de tus comentarios y espero que podamos trabajar en conjunto muy pronto.
+
+
+
+Saludos,</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

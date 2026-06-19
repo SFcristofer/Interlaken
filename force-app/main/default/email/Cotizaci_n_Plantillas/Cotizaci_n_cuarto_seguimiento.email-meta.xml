@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Membrete_est_ndar_Interlaken</letterhead>
+    <name>Cotización cuarto seguimiento</name>
+    <style>freeForm</style>
+    <subject>{!Quote.Primer_nombre_contacto__c} Seguimos listos para impulsar tu operación con nuestros montacargas y equipos HELI</subject>
+    <textOnly>Hola  {!Quote.Primer_nombre_contacto__c},
+
+
+
+Espero que estés teniendo un excelente día. Han pasado un par de meses desde que te compartí la cotización, y quiero recordarte que seguimos aquí para apoyarte con la mejor solución en equipos de manejo de materiales.
+
+En Interlaken Maquinaria te ofrecemos:
+
+Reconocimiento Internacional – Somos el distribuidor #1 de HELI en América, garantizando calidad y respaldo.
+Equipos para entrega inmediata – Montacargas eléctricos, de combustión, reach trucks, order pickers y más.
+Innovación y ahorro – Tecnología con baterías de litio sin mantenimiento, máxima eficiencia y diseño ergonómico.
+Servicio postventa confiable – Técnicos especializados y refacciones originales para que tus operaciones nunca se detengan.
+
+Si necesitas ajustar la propuesta, resolver dudas o simplemente platicar sobre tu operación, dime y con gusto te apoyo. Si los tiempos han cambiado, no hay problema, estaré en contacto para cuando lo necesites.
+
+¿Te gustaría agendar una llamada o visita? Dime qué día y hora te funcionan mejor.
+
+Gracias por tu tiempo y confianza. Espero que podamos trabajar juntos pronto.
+
+
+
+
+
+Saludos,
+
+
+
+
+
+{!User.Firma__c}</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

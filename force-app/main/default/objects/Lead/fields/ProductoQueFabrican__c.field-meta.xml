@@ -1,0 +1,459 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ProductoQueFabrican__c</fullName>
+    <label>Producto que fabrican</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Alfombra</fullName>
+                <default>false</default>
+                <label>Alfombra</label>
+            </value>
+            <value>
+                <fullName>Bastones (palos de escoba)</fullName>
+                <default>false</default>
+                <label>Bastones (palos de escoba)</label>
+            </value>
+            <value>
+                <fullName>Biberones</fullName>
+                <default>false</default>
+                <label>Biberones</label>
+            </value>
+            <value>
+                <fullName>Blisterpack</fullName>
+                <default>false</default>
+                <label>Blisterpack</label>
+            </value>
+            <value>
+                <fullName>Bolsas</fullName>
+                <default>false</default>
+                <label>Bolsas</label>
+            </value>
+            <value>
+                <fullName>BOPP</fullName>
+                <default>false</default>
+                <label>BOPP</label>
+            </value>
+            <value>
+                <fullName>Botellas</fullName>
+                <default>false</default>
+                <label>Botellas</label>
+            </value>
+            <value>
+                <fullName>Botes de Basura</fullName>
+                <default>false</default>
+                <label>Botes de Basura</label>
+            </value>
+            <value>
+                <fullName>Bovedilla</fullName>
+                <default>false</default>
+                <label>Bovedilla</label>
+            </value>
+            <value>
+                <fullName>Cajas</fullName>
+                <default>false</default>
+                <label>Cajas</label>
+            </value>
+            <value>
+                <fullName>Carretes</fullName>
+                <default>false</default>
+                <label>Carretes</label>
+            </value>
+            <value>
+                <fullName>CD</fullName>
+                <default>false</default>
+                <label>CD</label>
+            </value>
+            <value>
+                <fullName>Cepillos</fullName>
+                <default>false</default>
+                <label>Cepillos</label>
+            </value>
+            <value>
+                <fullName>Chanclas</fullName>
+                <default>false</default>
+                <label>Chanclas</label>
+            </value>
+            <value>
+                <fullName>Charolas</fullName>
+                <default>false</default>
+                <label>Charolas</label>
+            </value>
+            <value>
+                <fullName>Cobertores</fullName>
+                <default>false</default>
+                <label>Cobertores</label>
+            </value>
+            <value>
+                <fullName>Codos</fullName>
+                <default>false</default>
+                <label>Codos</label>
+            </value>
+            <value>
+                <fullName>Colchones</fullName>
+                <default>false</default>
+                <label>Colchones</label>
+            </value>
+            <value>
+                <fullName>Combustible / Energia</fullName>
+                <default>false</default>
+                <label>Combustible / Energia</label>
+            </value>
+            <value>
+                <fullName>Comederos y bebederos</fullName>
+                <default>false</default>
+                <label>Comederos y bebederos</label>
+            </value>
+            <value>
+                <fullName>Corrugado Plástico</fullName>
+                <default>false</default>
+                <label>Corrugado Plástico</label>
+            </value>
+            <value>
+                <fullName>Costales (Sacos)</fullName>
+                <default>false</default>
+                <label>Costales (Sacos)</label>
+            </value>
+            <value>
+                <fullName>Cubetas</fullName>
+                <default>false</default>
+                <label>Cubetas</label>
+            </value>
+            <value>
+                <fullName>Cubiertos desechables</fullName>
+                <default>false</default>
+                <label>Cubiertos desechables</label>
+            </value>
+            <value>
+                <fullName>Cuerdas (jarcias)</fullName>
+                <default>false</default>
+                <label>Cuerdas (jarcias)</label>
+            </value>
+            <value>
+                <fullName>Durmientes</fullName>
+                <default>false</default>
+                <label>Durmientes</label>
+            </value>
+            <value>
+                <fullName>DVD</fullName>
+                <default>false</default>
+                <label>DVD</label>
+            </value>
+            <value>
+                <fullName>Envases</fullName>
+                <default>false</default>
+                <label>Envases</label>
+            </value>
+            <value>
+                <fullName>Escobas</fullName>
+                <default>false</default>
+                <label>Escobas</label>
+            </value>
+            <value>
+                <fullName>Espumados</fullName>
+                <default>false</default>
+                <label>Espumados</label>
+            </value>
+            <value>
+                <fullName>Exhibidores</fullName>
+                <default>false</default>
+                <label>Exhibidores</label>
+            </value>
+            <value>
+                <fullName>Fibra</fullName>
+                <default>false</default>
+                <label>Fibra</label>
+            </value>
+            <value>
+                <fullName>Fleje</fullName>
+                <default>false</default>
+                <label>Fleje</label>
+            </value>
+            <value>
+                <fullName>Garrafones</fullName>
+                <default>false</default>
+                <label>Garrafones</label>
+            </value>
+            <value>
+                <fullName>Guantes desechables</fullName>
+                <default>false</default>
+                <label>Guantes desechables</label>
+            </value>
+            <value>
+                <fullName>Herramientas</fullName>
+                <default>false</default>
+                <label>Herramientas</label>
+            </value>
+            <value>
+                <fullName>Hilos</fullName>
+                <default>false</default>
+                <label>Hilos</label>
+            </value>
+            <value>
+                <fullName>Hojuela Lavada</fullName>
+                <default>false</default>
+                <label>Hojuela Lavada</label>
+            </value>
+            <value>
+                <fullName>Impermeabilizantes</fullName>
+                <default>false</default>
+                <label>Impermeabilizantes</label>
+            </value>
+            <value>
+                <fullName>Jarras</fullName>
+                <default>false</default>
+                <label>Jarras</label>
+            </value>
+            <value>
+                <fullName>Jaulas</fullName>
+                <default>false</default>
+                <label>Jaulas</label>
+            </value>
+            <value>
+                <fullName>Juguetes</fullName>
+                <default>false</default>
+                <label>Juguetes</label>
+            </value>
+            <value>
+                <fullName>Lamina</fullName>
+                <default>false</default>
+                <label>Lamina</label>
+            </value>
+            <value>
+                <fullName>Lava manos</fullName>
+                <default>false</default>
+                <label>Lava manos</label>
+            </value>
+            <value>
+                <fullName>Macetas</fullName>
+                <default>false</default>
+                <label>Macetas</label>
+            </value>
+            <value>
+                <fullName>Madera Plastica</fullName>
+                <default>false</default>
+                <label>Madera Plastica</label>
+            </value>
+            <value>
+                <fullName>Mallas</fullName>
+                <default>false</default>
+                <label>Mallas</label>
+            </value>
+            <value>
+                <fullName>Manguera</fullName>
+                <default>false</default>
+                <label>Manguera</label>
+            </value>
+            <value>
+                <fullName>Masterbach</fullName>
+                <default>false</default>
+                <label>Masterbach</label>
+            </value>
+            <value>
+                <fullName>Medias Cañas</fullName>
+                <default>false</default>
+                <label>Medias Cañas</label>
+            </value>
+            <value>
+                <fullName>Molduras</fullName>
+                <default>false</default>
+                <label>Molduras</label>
+            </value>
+            <value>
+                <fullName>Muebles</fullName>
+                <default>false</default>
+                <label>Muebles</label>
+            </value>
+            <value>
+                <fullName>Muelles</fullName>
+                <default>false</default>
+                <label>Muelles</label>
+            </value>
+            <value>
+                <fullName>Palanganas</fullName>
+                <default>false</default>
+                <label>Palanganas</label>
+            </value>
+            <value>
+                <fullName>Pancartas para campañas políticas</fullName>
+                <default>false</default>
+                <label>Pancartas para campañas políticas</label>
+            </value>
+            <value>
+                <fullName>Paneles</fullName>
+                <default>false</default>
+                <label>Paneles</label>
+            </value>
+            <value>
+                <fullName>Pegamentos</fullName>
+                <default>false</default>
+                <label>Pegamentos</label>
+            </value>
+            <value>
+                <fullName>Pelet Grado Alimenticio</fullName>
+                <default>false</default>
+                <label>Pelet Grado Alimenticio</label>
+            </value>
+            <value>
+                <fullName>Pelets</fullName>
+                <default>false</default>
+                <label>Pelets</label>
+            </value>
+            <value>
+                <fullName>Pelicula</fullName>
+                <default>false</default>
+                <label>Pelicula</label>
+            </value>
+            <value>
+                <fullName>Pelicula impresa</fullName>
+                <default>false</default>
+                <label>Pelicula impresa</label>
+            </value>
+            <value>
+                <fullName>Pelicula Termoencogible</fullName>
+                <default>false</default>
+                <label>Pelicula Termoencogible</label>
+            </value>
+            <value>
+                <fullName>Perfiles</fullName>
+                <default>false</default>
+                <label>Perfiles</label>
+            </value>
+            <value>
+                <fullName>Piezas Automotrices</fullName>
+                <default>false</default>
+                <label>Piezas Automotrices</label>
+            </value>
+            <value>
+                <fullName>Planchas de Lamina</fullName>
+                <default>false</default>
+                <label>Planchas de Lamina</label>
+            </value>
+            <value>
+                <fullName>Platos desechables</fullName>
+                <default>false</default>
+                <label>Platos desechables</label>
+            </value>
+            <value>
+                <fullName>poliducto</fullName>
+                <default>false</default>
+                <label>poliducto</label>
+            </value>
+            <value>
+                <fullName>Polistrech</fullName>
+                <default>false</default>
+                <label>Polistrech</label>
+            </value>
+            <value>
+                <fullName>Polyburbuja</fullName>
+                <default>false</default>
+                <label>Polyburbuja</label>
+            </value>
+            <value>
+                <fullName>Polyfoam</fullName>
+                <default>false</default>
+                <label>Polyfoam</label>
+            </value>
+            <value>
+                <fullName>Popotes</fullName>
+                <default>false</default>
+                <label>Popotes</label>
+            </value>
+            <value>
+                <fullName>Rafia</fullName>
+                <default>false</default>
+                <label>Rafia</label>
+            </value>
+            <value>
+                <fullName>Recipientes</fullName>
+                <default>false</default>
+                <label>Recipientes</label>
+            </value>
+            <value>
+                <fullName>Recogedores</fullName>
+                <default>false</default>
+                <label>Recogedores</label>
+            </value>
+            <value>
+                <fullName>Rollos</fullName>
+                <default>false</default>
+                <label>Rollos</label>
+            </value>
+            <value>
+                <fullName>Super Sacos PP</fullName>
+                <default>false</default>
+                <label>Super Sacos PP</label>
+            </value>
+            <value>
+                <fullName>Tambos</fullName>
+                <default>false</default>
+                <label>Tambos</label>
+            </value>
+            <value>
+                <fullName>Tapas</fullName>
+                <default>false</default>
+                <label>Tapas</label>
+            </value>
+            <value>
+                <fullName>Tarimas</fullName>
+                <default>false</default>
+                <label>Tarimas</label>
+            </value>
+            <value>
+                <fullName>Tarjas</fullName>
+                <default>false</default>
+                <label>Tarjas</label>
+            </value>
+            <value>
+                <fullName>Telas</fullName>
+                <default>false</default>
+                <label>Telas</label>
+            </value>
+            <value>
+                <fullName>Tinacos</fullName>
+                <default>false</default>
+                <label>Tinacos</label>
+            </value>
+            <value>
+                <fullName>Tope Vial</fullName>
+                <default>false</default>
+                <label>Tope Vial</label>
+            </value>
+            <value>
+                <fullName>Tuberia</fullName>
+                <default>false</default>
+                <label>Tuberia</label>
+            </value>
+            <value>
+                <fullName>Tupperware</fullName>
+                <default>false</default>
+                <label>Tupperware</label>
+            </value>
+            <value>
+                <fullName>Unicel</fullName>
+                <default>false</default>
+                <label>Unicel</label>
+            </value>
+            <value>
+                <fullName>Vaso de Licuadora</fullName>
+                <default>false</default>
+                <label>Vaso de Licuadora</label>
+            </value>
+            <value>
+                <fullName>Vasos</fullName>
+                <default>false</default>
+                <label>Vasos</label>
+            </value>
+            <value>
+                <fullName>Vigueta</fullName>
+                <default>false</default>
+                <label>Vigueta</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>6</visibleLines>
+</CustomField>

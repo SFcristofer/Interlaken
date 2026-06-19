@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>Descalificado</fullName>
+        <default>false</default>
+        <label>Descalificado</label>
+        <converted>false</converted>
+    </standardValue>
+    <standardValue>
+        <fullName>Nuevo</fullName>
+        <default>true</default>
+        <label>Nuevo</label>
+        <converted>false</converted>
+    </standardValue>
+    <standardValue>
+        <fullName>En proceso</fullName>
+        <default>false</default>
+        <label>En proceso</label>
+        <converted>false</converted>
+    </standardValue>
+    <standardValue>
+        <fullName>Pendiente</fullName>
+        <default>false</default>
+        <label>Pendiente</label>
+        <converted>false</converted>
+    </standardValue>
+    <standardValue>
+        <fullName>Calificado</fullName>
+        <default>false</default>
+        <label>Calificado</label>
+        <converted>true</converted>
+    </standardValue>
+</StandardValueSet>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <alerts>
+        <fullName>Cotizaci_n_cuarto_seguimiento_Alerta</fullName>
+        <description>Cotización cuarto seguimiento Alerta</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Cotizaci_n_Plantillas/Cotizaci_n_cuarto_seguimiento</template>
+    </alerts>
+    <alerts>
+        <fullName>Cotizaci_n_quinto_seguimiento_Alerta</fullName>
+        <description>Cotización quinto seguimiento Alerta</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Cotizaci_n_Plantillas/Cotizaci_n_quinto_seguimiento</template>
+    </alerts>
+    <alerts>
+        <fullName>Cotizaci_n_segundo_seguimiento_Alerta</fullName>
+        <description>Cotización segundo seguimiento Alerta</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Cotizaci_n_Plantillas/Cotizaci_n_segundo_seguimiento</template>
+    </alerts>
+    <alerts>
+        <fullName>Cotizaci_n_septimo_seguimiento_Alerta</fullName>
+        <description>Cotización septimo seguimiento Alerta</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Cotizaci_n_Plantillas/Cotizaci_n_S_ptimo_seguimiento</template>
+    </alerts>
+    <alerts>
+        <fullName>Cotizaci_n_sexto_seguimiento_Alerta</fullName>
+        <description>Cotización sexto seguimiento Alerta</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Cotizaci_n_Plantillas/Cotizaci_n_Sexto_seguimiento</template>
+    </alerts>
+    <alerts>
+        <fullName>Cotizaci_n_tercer_seguimiento_Alerta</fullName>
+        <description>Cotización tercer seguimiento Alerta</description>
+        <protected>false</protected>
+        <recipients>
+            <field>ContactId</field>
+            <type>contactLookup</type>
+        </recipients>
+        <recipients>
+            <type>owner</type>
+        </recipients>
+        <senderType>CurrentUser</senderType>
+        <template>Cotizaci_n_Plantillas/Cotizaci_n_tercer_seguimiento</template>
+    </alerts>
+</Workflow>

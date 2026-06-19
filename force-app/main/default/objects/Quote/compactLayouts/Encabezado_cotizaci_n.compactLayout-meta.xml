@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CompactLayout xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Encabezado_cotizaci_n</fullName>
+    <fields>Name</fields>
+    <fields>QuoteNumber</fields>
+    <fields>ContactId</fields>
+    <fields>Email</fields>
+    <fields>OpportunityId</fields>
+    <fields>Phone</fields>
+    <fields>GrandTotal</fields>
+    <label>Encabezado cotización</label>
+</CompactLayout>

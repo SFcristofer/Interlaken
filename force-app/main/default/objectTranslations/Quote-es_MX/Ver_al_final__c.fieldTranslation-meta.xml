@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomFieldTranslation xmlns="http://soap.sforce.com/2006/04/metadata">
+    <help><!-- Selecciona que información se muestra en la fila de totales --></help>
+    <label><!-- Ver al final --></label>
+    <name>Ver_al_final__c</name>
+    <picklistValues>
+        <masterLabel>Ambos</masterLabel>
+        <translation><!-- Ambos --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Descuento</masterLabel>
+        <translation><!-- Descuento --></translation>
+    </picklistValues>
+    <picklistValues>
+        <masterLabel>Total</masterLabel>
+        <translation><!-- Total --></translation>
+    </picklistValues>
+</CustomFieldTranslation>

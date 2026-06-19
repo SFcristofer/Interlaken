@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Membrete_est_ndar_Interlaken</letterhead>
+    <name>Cotización Sexto seguimiento</name>
+    <style>freeForm</style>
+    <subject>{!Quote.Primer_nombre_contacto__c}, grandes cambios en un año… ¡y mejores soluciones para ti!</subject>
+    <textOnly>Hola [Nombre],
+
+Espero que estés teniendo un gran día. Ha pasado un año desde que te compartí nuestra propuesta, y quiero aprovechar este momento para recordarte que seguimos aquí, listos para ayudarte a optimizar tu operación con los mejores equipos de manejo de materiales.
+
+Durante este tiempo, en Interlaken Maquinaria hemos evolucionado para ofrecerte más y mejores soluciones. Déjame contarte algunas novedades que pueden marcar la diferencia en tu empresa:
+
+El inventario más grande de equipos HELI en México, listos para entrega inmediata:
+
+Montacargas eléctricos con batería de litio y de combustión.
+Reach trucks con mástil sencillo y doble para grandes alturas.
+Montacargas articulados, order pickers, apiladores y más.
+Plataformas elevadoras y patines eléctricos/hidráulicos.
+Aditamentos especiales para maximizar eficiencia.
+
+Compromiso con la sostenibilidad:
+Los equipos con baterías de litio libres de mantenimiento no solo aumentan la productividad, sino que reducen costos operativos y hacen más eficiente y sustentable tu operación.
+
+Confianza que habla por sí misma:
+Empresas como Biopappel, Chedraui, Walmart y Liverpool siguen eligiéndonos por nuestra calidad y servicio postventa a nivel nacional.
+
+Además, fuimos reconocidos por segunda vez como el mejor distribuidor de HELI en América, reforzando nuestro compromiso contigo.
+
+¿Cómo podemos ayudarte hoy? Si quieres revisar nuevamente la propuesta, explorar nuevas opciones o coordinar una llamada/visita, estaré encantado/a de apoyarte.
+
+Gracias por tu tiempo y por considerar a Interlaken Maquinaria como tu aliado estratégico. ¡Quedo al pendiente de tus comentarios!
+
+Saludos,</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

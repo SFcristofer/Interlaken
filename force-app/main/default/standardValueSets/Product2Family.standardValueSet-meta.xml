@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<StandardValueSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <sorted>false</sorted>
+    <standardValue>
+        <fullName>None</fullName>
+        <default>false</default>
+        <label>None</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Litio</fullName>
+        <default>false</default>
+        <label>Litio</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Patines y Apiladores</fullName>
+        <default>false</default>
+        <label>Patines y Apiladores</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Grandes</fullName>
+        <default>false</default>
+        <label>Grandes</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Especiales</fullName>
+        <default>false</default>
+        <label>Especiales</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Equipos usados</fullName>
+        <default>false</default>
+        <label>Equipos usados</label>
+    </standardValue>
+    <standardValue>
+        <fullName>Combustión</fullName>
+        <default>false</default>
+        <label>Combustión</label>
+    </standardValue>
+</StandardValueSet>

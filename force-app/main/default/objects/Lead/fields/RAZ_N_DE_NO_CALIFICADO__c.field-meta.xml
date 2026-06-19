@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>RAZ_N_DE_NO_CALIFICADO__c</fullName>
+    <label>Razón de no calificado</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>Picklist</type>
+    <valueSet>
+        <controllingField>Status</controllingField>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>No acepto cotización</fullName>
+                <default>false</default>
+                <label>No acepto cotización</label>
+            </value>
+            <value>
+                <fullName>No está interesado</fullName>
+                <default>false</default>
+                <label>No está interesado</label>
+            </value>
+            <value>
+                <fullName>Quería renta</fullName>
+                <default>false</default>
+                <label>Quería renta</label>
+            </value>
+            <value>
+                <fullName>Compro con otra empresa</fullName>
+                <default>false</default>
+                <label>Compro con otra empresa</label>
+            </value>
+            <value>
+                <fullName>No cuenta con presupuesto actualmente</fullName>
+                <default>false</default>
+                <label>No cuenta con presupuesto actualmente</label>
+            </value>
+            <value>
+                <fullName>Contactar el próximo año</fullName>
+                <default>false</default>
+                <label>Contactar el próximo año</label>
+            </value>
+            <value>
+                <fullName>No brindo información</fullName>
+                <default>false</default>
+                <label>No brindo información</label>
+            </value>
+            <value>
+                <fullName>Proceso de respuesta lento</fullName>
+                <default>false</default>
+                <label>Proceso de respuesta lento</label>
+            </value>
+            <value>
+                <fullName>Solicitud de empleo/otro</fullName>
+                <default>false</default>
+                <label>Solicitud de empleo/otro</label>
+            </value>
+        </valueSetDefinition>
+        <valueSettings>
+            <controllingFieldValue>Descalificado</controllingFieldValue>
+            <valueName>No acepto cotización</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Descalificado</controllingFieldValue>
+            <valueName>No está interesado</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Descalificado</controllingFieldValue>
+            <valueName>Quería renta</valueName>
+        </valueSettings>
+        <valueSettings>
+            <controllingFieldValue>Descalificado</controllingFieldValue>
+            <valueName>Compro con otra empresa</valueName>
+        </valueSettings>
+    </valueSet>
+</CustomField>

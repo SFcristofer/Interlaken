@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>CAMPAIGN MC_PATIN MAY24</name>
+    <style>none</style>
+    <subject>¡PROMOCIÓN COMPRA 2 MONTACARGAS Y LLÉVATE 1 PATIN GRATIS!</subject>
+    <textOnly>Interlaken Maquinaria SA de CV
+http://helimexico.com/
+info@interlakenmaq.com
+Teléfono:  (55) 90356953</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

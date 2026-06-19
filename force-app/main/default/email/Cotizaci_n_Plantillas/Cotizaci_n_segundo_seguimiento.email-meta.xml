@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <letterhead>Membrete_est_ndar_Interlaken</letterhead>
+    <name>Cotización segundo seguimiento</name>
+    <style>freeForm</style>
+    <subject>{!Quote.Primer_nombre_contacto__c}, ¿Necesitas más información sobre los montacargas y equipos HELI?</subject>
+    <textOnly>Estimado/a {!Quote.Nombre_del_cliente__c},
+
+
+
+Espero que estés teniendo un gran día. Te escribo para darle seguimiento a la cotización que te compartí la semana pasada y asegurarme de que tengas toda la información necesaria para tomar la mejor decisión.
+
+
+
+Sé que elegir el equipo adecuado es clave para la eficiencia y rentabilidad de tus operaciones, por eso quiero apoyarte en lo que necesites. Si hay algún detalle de la propuesta que quieras ajustar o si tienes dudas sobre los equipos, estoy aquí para resolverlas.
+
+
+
+Entrega inmediata: Contamos con un amplio inventario para que no tengas que esperar.
+Garantía y servicio postventa: Mantenemos tus equipos en óptimas condiciones con nuestro soporte a nivel nacional.
+Casos de éxito comprobados: Empresas como PETSTAR (Coca-Cola Company), Bimbo y MercadoLibre ya confían en nuestra tecnología.
+
+
+
+Para que conozcas más sobre la calidad y el respaldo que ofrecemos, te comparto un video de PETSTAR, la empresa de reciclaje grado alimenticio más grande del mundo, donde puedes ver nuestros equipos en acción, además de saber lo que piensan de nuestro servicio de mantenimiento y de nuestros equipos:
+
+
+
+Ver video
+
+
+
+Si aún necesitas más tiempo para evaluar la propuesta, no hay problema. Pero si quieres que platiquemos en una llamada o visita, dime qué día y hora te funciona mejor y con gusto lo agendamos.
+
+Quedo atento a tus comentarios. ¡Gracias por tu tiempo!
+
+
+
+Saludos</textOnly>
+    <type>html</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>MateriaPrimaQueUtilizan__c</fullName>
+    <label>Materia Prima que Utilizan</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>ABS</fullName>
+                <default>false</default>
+                <label>ABS</label>
+            </value>
+            <value>
+                <fullName>ABS/PC</fullName>
+                <default>false</default>
+                <label>ABS/PC</label>
+            </value>
+            <value>
+                <fullName>ADITIVOS</fullName>
+                <default>false</default>
+                <label>ADITIVOS</label>
+            </value>
+            <value>
+                <fullName>ALUMINIO</fullName>
+                <default>false</default>
+                <label>ALUMINIO</label>
+            </value>
+            <value>
+                <fullName>EPDM</fullName>
+                <default>false</default>
+                <label>EPDM</label>
+            </value>
+            <value>
+                <fullName>EPS POLIESTIRENO EXPANDIBLE</fullName>
+                <default>false</default>
+                <label>EPS POLIESTIRENO EXPANDIBLE</label>
+            </value>
+            <value>
+                <fullName>EVA</fullName>
+                <default>false</default>
+                <label>EVA</label>
+            </value>
+            <value>
+                <fullName>FV FIBRA DE VIDRIO</fullName>
+                <default>false</default>
+                <label>FV FIBRA DE VIDRIO</label>
+            </value>
+            <value>
+                <fullName>GPPS POLIESTIRENO CRITAL</fullName>
+                <default>false</default>
+                <label>GPPS POLIESTIRENO CRITAL</label>
+            </value>
+            <value>
+                <fullName>HDPEHMW ALTO PESO MOLECULAR</fullName>
+                <default>false</default>
+                <label>HDPEHMW ALTO PESO MOLECULAR</label>
+            </value>
+            <value>
+                <fullName>HDPE POLIETILENO DE ALTA DENSIDAD</fullName>
+                <default>false</default>
+                <label>HDPE POLIETILENO DE ALTA DENSIDAD</label>
+            </value>
+            <value>
+                <fullName>HDPEUHMW</fullName>
+                <default>false</default>
+                <label>HDPEUHMW</label>
+            </value>
+            <value>
+                <fullName>HIPS POLIESTIRENO DE ALTO IMPACTO</fullName>
+                <default>false</default>
+                <label>HIPS POLIESTIRENO DE ALTO IMPACTO</label>
+            </value>
+            <value>
+                <fullName>IONOMERO SURLIN</fullName>
+                <default>false</default>
+                <label>IONOMERO SURLIN</label>
+            </value>
+            <value>
+                <fullName>LDPE POLIETILENO DE BAJA DENSIDAD</fullName>
+                <default>false</default>
+                <label>LDPE POLIETILENO DE BAJA DENSIDAD</label>
+            </value>
+            <value>
+                <fullName>LLDPE LINEAL</fullName>
+                <default>false</default>
+                <label>LLDPE LINEAL</label>
+            </value>
+            <value>
+                <fullName>MADERA</fullName>
+                <default>false</default>
+                <label>MADERA</label>
+            </value>
+            <value>
+                <fullName>MIPS POLIESTIRENO DE MEDIO IMPACTO</fullName>
+                <default>false</default>
+                <label>MIPS POLIESTIRENO DE MEDIO IMPACTO</label>
+            </value>
+            <value>
+                <fullName>PA NYLON</fullName>
+                <default>false</default>
+                <label>PA NYLON</label>
+            </value>
+            <value>
+                <fullName>PBT</fullName>
+                <default>false</default>
+                <label>PBT</label>
+            </value>
+            <value>
+                <fullName>PC7ABS</fullName>
+                <default>false</default>
+                <label>PC7ABS</label>
+            </value>
+            <value>
+                <fullName>PC POLICARBONATO</fullName>
+                <default>false</default>
+                <label>PC POLICARBONATO</label>
+            </value>
+            <value>
+                <fullName>PET</fullName>
+                <default>false</default>
+                <label>PET</label>
+            </value>
+            <value>
+                <fullName>PET G</fullName>
+                <default>false</default>
+                <label>PET G</label>
+            </value>
+            <value>
+                <fullName>PIGMENTOS</fullName>
+                <default>false</default>
+                <label>PIGMENTOS</label>
+            </value>
+            <value>
+                <fullName>PMMA ACRILICO</fullName>
+                <default>false</default>
+                <label>PMMA ACRILICO</label>
+            </value>
+            <value>
+                <fullName>POLIALUMINIO</fullName>
+                <default>false</default>
+                <label>POLIALUMINIO</label>
+            </value>
+            <value>
+                <fullName>PON ACETAL</fullName>
+                <default>false</default>
+                <label>PON ACETAL</label>
+            </value>
+            <value>
+                <fullName>PPC POLIPROPILENO COPOLIMERO</fullName>
+                <default>false</default>
+                <label>PPC POLIPROPILENO COPOLIMERO</label>
+            </value>
+            <value>
+                <fullName>PPH POLIPROPILENO HOMOPOLIMERO</fullName>
+                <default>false</default>
+                <label>PPH POLIPROPILENO HOMOPOLIMERO</label>
+            </value>
+            <value>
+                <fullName>PP POLIPROPILENO</fullName>
+                <default>false</default>
+                <label>PP POLIPROPILENO</label>
+            </value>
+            <value>
+                <fullName>PS POLIESTIRENO</fullName>
+                <default>false</default>
+                <label>PS POLIESTIRENO</label>
+            </value>
+            <value>
+                <fullName>PUR POLIURETANO</fullName>
+                <default>false</default>
+                <label>PUR POLIURETANO</label>
+            </value>
+            <value>
+                <fullName>PVC</fullName>
+                <default>false</default>
+                <label>PVC</label>
+            </value>
+            <value>
+                <fullName>PVCF FLEXIBLE</fullName>
+                <default>false</default>
+                <label>PVCF FLEXIBLE</label>
+            </value>
+            <value>
+                <fullName>PVCR RIGIDO</fullName>
+                <default>false</default>
+                <label>PVCR RIGIDO</label>
+            </value>
+            <value>
+                <fullName>SAN</fullName>
+                <default>false</default>
+                <label>SAN</label>
+            </value>
+            <value>
+                <fullName>TPE</fullName>
+                <default>false</default>
+                <label>TPE</label>
+            </value>
+            <value>
+                <fullName>TPO</fullName>
+                <default>false</default>
+                <label>TPO</label>
+            </value>
+            <value>
+                <fullName>TPR</fullName>
+                <default>false</default>
+                <label>TPR</label>
+            </value>
+            <value>
+                <fullName>TPU</fullName>
+                <default>false</default>
+                <label>TPU</label>
+            </value>
+            <value>
+                <fullName>TPV</fullName>
+                <default>false</default>
+                <label>TPV</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>6</visibleLines>
+</CustomField>

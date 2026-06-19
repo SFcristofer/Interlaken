@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>ClasificacionDelNegocio__c</fullName>
+    <label>Clasificación del negocio</label>
+    <required>false</required>
+    <trackFeedHistory>false</trackFeedHistory>
+    <type>MultiselectPicklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Acopiador</fullName>
+                <default>false</default>
+                <label>Acopiador</label>
+            </value>
+            <value>
+                <fullName>Addax</fullName>
+                <default>false</default>
+                <label>Addax</label>
+            </value>
+            <value>
+                <fullName>Asociaciones</fullName>
+                <default>false</default>
+                <label>Asociaciones</label>
+            </value>
+            <value>
+                <fullName>Broker</fullName>
+                <default>false</default>
+                <label>Broker</label>
+            </value>
+            <value>
+                <fullName>Cartonero</fullName>
+                <default>false</default>
+                <label>Cartonero</label>
+            </value>
+            <value>
+                <fullName>Chacharero</fullName>
+                <default>false</default>
+                <label>Chacharero</label>
+            </value>
+            <value>
+                <fullName>Competidor</fullName>
+                <default>false</default>
+                <label>Competidor</label>
+            </value>
+            <value>
+                <fullName>Compounder</fullName>
+                <default>false</default>
+                <label>Compounder</label>
+            </value>
+            <value>
+                <fullName>Distribuidor de Materia Prima</fullName>
+                <default>false</default>
+                <label>Distribuidor de Materia Prima</label>
+            </value>
+            <value>
+                <fullName>Distribuidor de Producto Terminado</fullName>
+                <default>false</default>
+                <label>Distribuidor de Producto Terminado</label>
+            </value>
+            <value>
+                <fullName>Maquinaria</fullName>
+                <default>false</default>
+                <label>Maquinaria</label>
+            </value>
+            <value>
+                <fullName>Metalero</fullName>
+                <default>false</default>
+                <label>Metalero</label>
+            </value>
+            <value>
+                <fullName>Otros</fullName>
+                <default>false</default>
+                <label>Otros</label>
+            </value>
+            <value>
+                <fullName>Reciclador</fullName>
+                <default>false</default>
+                <label>Reciclador</label>
+            </value>
+            <value>
+                <fullName>Refineria</fullName>
+                <default>false</default>
+                <label>Refineria</label>
+            </value>
+            <value>
+                <fullName>Transformador</fullName>
+                <default>false</default>
+                <label>Transformador</label>
+            </value>
+            <value>
+                <fullName>Usuario Integrado</fullName>
+                <default>false</default>
+                <label>Usuario Integrado</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+    <visibleLines>6</visibleLines>
+</CustomField>

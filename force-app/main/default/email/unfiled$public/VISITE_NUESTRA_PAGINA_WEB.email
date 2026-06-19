@@ -1,0 +1,23 @@
+Apreciable {!Lead.Name} <br/>
+<p>
+          Lo invitamos a visitar nuestra nueva página WEB para que pueda conocer los montacargas y todos los equipos que ofrecemos. </p>
+</p>   
+          Podrá ver videos, fichas técnicas, solicitar cotizaciones de arrendamiento y conocer noticias relevantes de nuestra compañía. </p>
+<p>
+          Nuestros especialistas están listos para apoyarlo mediante un chat en vivo. Ahora también nuestros clientes pueden levantar un ticket vía web para solicitar un servicio de mantenimiento. </p>
+</p>   
+<br/>
+
+<a href="helimontacargas.com.mx"> <img src="https://c.na30.content.force.com/servlet/servlet.ImageServer?id=01536000001ctnT&oid=00DVD00000EBXmz&lastMod=1475559820000"> </a>
+<br/>
+<br/>
+<p>    Los esperamos en nuestro sitio WEB!
+<br/>
+<br/>
+<img src="https://c.na30.content.force.com/servlet/servlet.ImageServer?id=01536000000Fsaq&oid=00DVD00000EBXmz&lastMod=1457736552000" /> <br/>
+<span style="background-color:#f1c232;"><b> Interlaken Maquinaria SA de CV </b></span><br/>
+<b> {!User.Name} </b> <br/>
+<b> {!User.Title}</b> <br/>
+<b>Tel Oficina : {!User.Phone}   </b><br/>
+<b> Celular :   {!User.MobilePhone}  </b><br/>
+<b> http://helimontacargas.com.mx/ </b><br/>

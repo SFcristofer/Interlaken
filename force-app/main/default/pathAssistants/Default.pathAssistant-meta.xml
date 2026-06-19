@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PathAssistant xmlns="http://soap.sforce.com/2006/04/metadata">
+    <active>true</active>
+    <entityName>Lead</entityName>
+    <fieldName>Status</fieldName>
+    <masterLabel>Default</masterLabel>
+    <pathAssistantSteps>
+        <info>&lt;strong&gt;Congratulations! &lt;/strong&gt;Now it’s time to convert the lead record to an opportunity. Then, continue the qualification process with your new contact.</info>
+        <picklistValueName>Calificado</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>RAZ_N_DE_NO_CALIFICADO__c</fieldNames>
+        <picklistValueName>Descalificado</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Email</fieldNames>
+        <fieldNames>Description</fieldNames>
+        <fieldNames>Phone</fieldNames>
+        <info>&lt;p&gt;.&lt;/p&gt;</info>
+        <picklistValueName>En proceso</picklistValueName>
+    </pathAssistantSteps>
+    <pathAssistantSteps>
+        <fieldNames>Revisi_n_de_cotizaci_n__c</fieldNames>
+        <fieldNames>Description</fieldNames>
+        <fieldNames>Cotizaci_n_validada__c</fieldNames>
+        <picklistValueName>Nuevo</picklistValueName>
+    </pathAssistantSteps>
+    <recordTypeName>__MASTER__</recordTypeName>
+</PathAssistant>

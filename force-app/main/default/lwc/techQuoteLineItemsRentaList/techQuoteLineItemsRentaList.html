@@ -1,0 +1,77 @@
+<template>
+    <!-- Contenedor principal replicando el estilo de related list nativa -->
+    <div class="related-list-container">
+
+        <!-- Header: fondo gris, icono, título y botones -->
+        <div class="related-list-header slds-grid slds-grid_vertical-align-center slds-p-around_small">
+            <div class="slds-media slds-media_center slds-has-flexi-truncate">
+                <div class="slds-media__figure">
+                    <span class="slds-icon_container slds-icon-standard-quote-line-item">
+                        <lightning-icon icon-name="standard:quote_line_item" size="small"></lightning-icon>
+                    </span>
+                </div>
+                <div class="slds-media__body">
+                    <h2 class="slds-card__header-title slds-text-heading_small">
+                        <strong>Quote Line Items ({lineCount})</strong>
+                    </h2>
+                </div>
+            </div>
+            <div class="slds-no-flex slds-grid" style="gap: 0.4rem;">
+                <lightning-button
+                    label="Agregar productos renta"
+                    onclick={handleOpenAgregarRenta}
+                ></lightning-button>
+                <lightning-button
+                    label="Modificar productos renta"
+                    onclick={handleOpenModificarRenta}
+                ></lightning-button>
+            </div>
+        </div>
+
+        <!-- Cuerpo -->
+        <div class="related-list-body">
+            <template lwc:if={isLoading}>
+                <div class="slds-p-around_medium slds-text-align_center">
+                    <lightning-spinner alternative-text="Cargando" size="small"></lightning-spinner>
+                </div>
+            </template>
+
+            <template lwc:if={hasData}>
+                <lightning-datatable
+                    key-field="id"
+                    data={lineItems}
+                    columns={columns}
+                    onsave={handleInlineSave}
+                    draft-values={draftValues}
+                    onrowaction={handleRowAction}
+                    hide-checkbox-column
+                ></lightning-datatable>
+            </template>
+
+            <template lwc:else>
+                <template lwc:if={isLoading}></template>
+                <template lwc:else>
+                    <div class="slds-p-around_medium slds-text-align_center slds-text-color_weak">
+                        No hay productos agregados a esta cotización.
+                    </div>
+                </template>
+            </template>
+        </div>
+    </div>
+
+    <template lwc:if={showAgregarModal}>
+        <c-tech-agregar-productos-renta
+            quote-id={recordId}
+            onclose={handleCloseModals}
+            onsaved={handleSaved}
+        ></c-tech-agregar-productos-renta>
+    </template>
+
+    <template lwc:if={showModificarModal}>
+        <c-tech-modificar-productos-renta
+            quote-id={recordId}
+            onclose={handleCloseModals}
+            onsaved={handleSaved}
+        ></c-tech-modificar-productos-renta>
+    </template>
+</template>

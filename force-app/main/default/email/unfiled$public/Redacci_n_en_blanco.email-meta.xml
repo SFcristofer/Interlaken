@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <description>Plantilla de email para comenzar la redacción de un mensaje en Lightning Experience</description>
+    <encodingKey>UTF-8</encodingKey>
+    <name>Redacción en blanco</name>
+    <relatedEntityType>Lead</relatedEntityType>
+    <style>none</style>
+    <subject>Tópico</subject>
+    <type>custom</type>
+    <uiType>SFX</uiType>
+</EmailTemplate>

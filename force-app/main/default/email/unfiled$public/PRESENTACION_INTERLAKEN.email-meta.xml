@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EmailTemplate xmlns="http://soap.sforce.com/2006/04/metadata">
+    <available>true</available>
+    <encodingKey>ISO-8859-1</encodingKey>
+    <name>PRESENTACION INTERLAKEN</name>
+    <style>none</style>
+    <subject>MONTACARGAS HELI</subject>
+    <textOnly>Apreciable {!Lead.Name}
+
+Interlaken Maquinaria S.A. De C.V. es una empresa mexicana especializada en maquinaria de elevacion y soluciones de almacenamiento.
+
+
+Somos distribuidores de la marca de montacargas HELI.
+
+Contamos con un extenso inventario de refacciones y tenemos el total respaldo de HELI con técnicos altamente capacitados.
+
+Esperando pueda ver la presentación adjunta para que conozca nuestro servicio y que nos consideren como una opción para su empresa cuando requieran de este tipo de equipos.
+
+
+Click en Presentación
+Saludos,
+
+Interlaken Maquinaria SA de CV
+{!User.Name}
+{!User.Title}
+Tel Oficina : {!User.Phone}
+Celular :   {!User.MobilePhone}
+
+VISITE NUESTRA PAGINA WEB
+http://helimontacargas.com.mx/</textOnly>
+    <type>custom</type>
+    <uiType>Aloha</uiType>
+</EmailTemplate>

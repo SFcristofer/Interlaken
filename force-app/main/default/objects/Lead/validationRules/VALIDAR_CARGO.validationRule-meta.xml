@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>VALIDAR_CARGO</fullName>
+    <active>false</active>
+    <description>VALIDEN CARGO</description>
+    <errorConditionFormula>AND( ISPICKVAL( Status,&quot;Cotizado&quot; )  || ISPICKVAL( Status,&quot;En proceso&quot; ) || ISPICKVAL( Status,&quot;Convertido&quot; ) , ISBLANK( Title )  )</errorConditionFormula>
+    <errorMessage>PONGAN EL CARGO</errorMessage>
+</ValidationRule>
