@@ -41,8 +41,8 @@ export default class ModificarProductosRenta extends LightningElement {
         const field = event.target.dataset.field;
         let value = event.target.value;
 
-        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor') {
-            value = Number(value);
+        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor' || field === 'discount') {
+            value = value ? Number(value) : null;
         }
 
         this.lines = this.lines.map((line) => {
@@ -50,18 +50,22 @@ export default class ModificarProductosRenta extends LightningElement {
                 return line;
             }
             const updated = { ...line, [field]: value };
-            updated.totalPrice = this.calcTotal(updated.capturedPrice, updated.quantity, updated.factor);
+            updated.totalPrice = this.calcTotal(updated.capturedPrice, updated.quantity, updated.factor, updated.discount);
             return updated;
         });
     }
 
     // Total de preview (antes de guardar). El total real (TotalPrice) lo recalcula
     // Salesforce tras el update y se refleja al refrescar la tabla principal.
-    calcTotal(capturedPrice, quantity, factor) {
+    calcTotal(capturedPrice, quantity, factor, discount) {
         if (!capturedPrice || !quantity || !factor) {
             return 0;
         }
-        return (capturedPrice / factor) * quantity;
+        let base = (capturedPrice / factor) * quantity;
+        if (discount && discount > 0) {
+            base = base * (1 - (discount / 100));
+        }
+        return base;
     }
 
     // ---------- Guardar / Cerrar ----------
@@ -73,7 +77,9 @@ export default class ModificarProductosRenta extends LightningElement {
             capturedPrice: parseFloat(l.capturedPrice),
             quantity: parseFloat(l.quantity),
             factor: parseFloat(l.factor),
-            direccion: l.direccion || null
+            discount: l.discount ? parseFloat(l.discount) : null,
+            direccion: l.direccion || null,
+            tiempoEntrega: l.tiempoEntrega || null
         }));
 
         const invalid = payload.find((l) => !l.factor || isNaN(l.factor) || l.factor <= 0);

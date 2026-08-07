@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <apiVersion>60.0</apiVersion>
+    <decisions>
+        <name>Tipo_de_Oportunidad</name>
+        <label>¿Qué Tipo de Oportunidad es?</label>
+        <locationX>314</locationX>
+        <locationY>287</locationY>
+        <defaultConnectorLabel>Otro</defaultConnectorLabel>
+        <rules>
+            <name>Es_Renta</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Tipo_oportunidad__c</leftValueReference>
+                <operator>Contains</operator>
+                <rightValue>
+                    <stringValue>Renta</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Actualizar_Renta</targetReference>
+            </connector>
+            <label>Es Renta</label>
+        </rules>
+        <rules>
+            <name>Es_Venta</name>
+            <conditionLogic>and</conditionLogic>
+            <conditions>
+                <leftValueReference>$Record.Tipo_oportunidad__c</leftValueReference>
+                <operator>Contains</operator>
+                <rightValue>
+                    <stringValue>Venta</stringValue>
+                </rightValue>
+            </conditions>
+            <connector>
+                <targetReference>Actualizar_Venta</targetReference>
+            </connector>
+            <label>Es Venta</label>
+        </rules>
+    </decisions>
+    <environments>Default</environments>
+    <interviewLabel>Tech Asignar Condiciones Cotizacion {!$Flow.CurrentDateTime}</interviewLabel>
+    <label>Tech Asignar Condiciones Cotizacion</label>
+    <processMetadataValues>
+        <name>BuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>CanvasMode</name>
+        <value>
+            <stringValue>AUTO_LAYOUT_CANVAS</stringValue>
+        </value>
+    </processMetadataValues>
+    <processMetadataValues>
+        <name>OriginBuilderType</name>
+        <value>
+            <stringValue>LightningFlowBuilder</stringValue>
+        </value>
+    </processMetadataValues>
+    <processType>AutoLaunchedFlow</processType>
+    <recordUpdates>
+        <name>Actualizar_Renta</name>
+        <label>Actualizar Renta</label>
+        <locationX>50</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Condiciones_Generales__c</field>
+            <value>
+                <elementReference>Texto_Renta</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <recordUpdates>
+        <name>Actualizar_Venta</name>
+        <label>Actualizar Venta</label>
+        <locationX>314</locationX>
+        <locationY>395</locationY>
+        <inputAssignments>
+            <field>Condiciones_Generales__c</field>
+            <value>
+                <elementReference>Texto_Venta</elementReference>
+            </value>
+        </inputAssignments>
+        <inputReference>$Record</inputReference>
+    </recordUpdates>
+    <start>
+        <locationX>188</locationX>
+        <locationY>0</locationY>
+        <connector>
+            <targetReference>Tipo_de_Oportunidad</targetReference>
+        </connector>
+        <object>Quote</object>
+        <recordTriggerType>Create</recordTriggerType>
+        <triggerType>RecordAfterSave</triggerType>
+    </start>
+    <status>Active</status>
+    <textTemplates>
+        <name>Texto_Renta</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>CONDICIONES GENERALES
+* Precios cotizados sin IVA. Aplica IVA del 16%.
+* Cotizacion valida por 30 días.
+ 
+CONDICIONES DE RENTA
+* Contrato de Renta con Equipos Nuevos a un Plazo Forzoso de 36 meses.
+* Para cerrar el trato / solicitar los equipos se requiere. 1) Recibir una orden de compra o carta formal donde venga especificado el interes por parte del cliente de cerrar un contrato de renta por
+36 meses con Interlaken Maquinaria. Dicha carta debera indicar los terminos pactados (Tales como: Modelos y Especificaciones de los Equipos Requeridos, Precios de Renta Mensuales,
+Plazo/Vigencia de 36 Meses, Condiciones, Tiempos de Entrega, Direccion de Entrega y de Uso de los Equipos, Datos Fiscales Completos y Firma del Representante Legal). 2) El cliente debera de
+aceptar las condiciones del Contrato de Renta y firmarlo. 3) El cliente deberá de pagar a Interlaken Maquinaria el costo de la renta en garantía que equivale a la renta 36 de 36 del contrato. Esta se
+paga por anticipado y se tomará en cuenta como la renta 36.
+* Se incluyen los Servicios de Mantenimiento Preventivo y Mantenimiento Correctivo por Desgaste Natural.
+* Se incluye 1 cambio de llantas sin costo por cada montacargas en el segundo año de renta, así como también en el tercer año de renta.
+* No se incluyen Mantenimientos Correctivos por Desgaste Excesivo, por Dolo, por Mal Uso de los equipos ó por Accidentes.
+* Es responsabilidad del cliente pagar la Póliza de Seguro de los equipos y compartir la póliza con el proveedor. El proveedor indicará cual es el costo al que se deben de asegurar lo equipos. La
+Póliza deberá de amparar Pérdida Total por Accidentes, Daños ocasionados por Incendio, Sismos, Inundaciones, ó por Derrumbes en la bodega del cliente. También deberá de incluir Pérdida
+Total por Robo de los equipos mientras estos se encuentren dentro de las instalciones del cliente.
+* Los equipos son propiedad de Interlaken Maquinaria al terminar el plazo especificado en el contrato.
+* Interlaken Maquinaria cuenta con las refacciones originales de la marca Heli y todos los conocimientos tecnicos para reparar los equipos.</text>
+    </textTemplates>
+    <textTemplates>
+        <name>Texto_Venta</name>
+        <isViewedAsPlainText>true</isViewedAsPlainText>
+        <text>Cotización válida por 30 días.
+Precios cotizados sin IVA. Aplica IVA del 16%.
+Los equipos se deben pagar al 100% antes de ser entregados así como el flete en caso de que aplique.
+El precio del flete en la Ciudad de México y área Metropolitana es sin costo en equipos contrabalanceados por debajo de 3.5 toneladas de capacidad de carga del equipo con alturas estándar. (Para entregar en otros Estados y equipos con alturas especiales, los fletes tienen un costo adicional).
+Anticipo del 50%, el otro 50% restante una vez el equipo esté en nuestras instalaciones. (En caso de no existir en inventario).
+Interlaken Maquinaria cuenta con refacciones originales de la marca Heli y todos los conocimientos técnicos para reparar los equipos.
+Sujeto a disponibilidad.</text>
+    </textTemplates>
+</Flow>

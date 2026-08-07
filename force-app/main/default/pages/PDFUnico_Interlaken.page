@@ -344,7 +344,7 @@
                 <apex:repeat var="n" value="{!quote.QuoteLineItems}" id="repeat">
                  
                     <tr>
-                        <td class="rich-text img btb brl" rowspan="{!IF(OR(quote.Opportunity.RecordType.Name == 'Renta', quote.Int_MostrarDescuento__c == 'Si'), 10, 8)}" style="text-align: center;">
+                        <td class="rich-text img btb brl" rowspan="{!IF(quote.Opportunity.RecordType.Name == 'Renta', 12, IF(quote.Int_MostrarDescuento__c == 'Si', 10, 8))}" style="text-align: center;">
                             <!-- Imagen del producto -->
                             <apex:image url="{!n.Product2.Imagen_del_producto__c}"/>
                            <!--  <apex:image url="{!URLFOR($Resource.ImpagenesPrueba, 'patincuadra.png')}?ver=1"/> -->
@@ -422,6 +422,24 @@
                                 </apex:outputText>
                         </td>
                     </tr>
+
+                    <!-- RENTA: Descuento -->
+                    <apex:outputPanel rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}" layout="none">
+                        <tr>
+                            <td class="tablaproductos btb brl pd" style="background-color:#d9d8d8" colspan="2">Descuento</td>
+                            <td class="tablaproductos btb brl pd" style="background-color:#d9d8d8" colspan="2">Precio Mensual Total con Descuento</td>
+                        </tr>
+                        <tr>
+                            <td class="pd btb brl" style="color: #0100fe;" colspan="2">
+                                {!IF(ISBLANK(n.Discount) || n.Discount == 0, 'N/A', TEXT(FLOOR(n.Discount)) + '%')}
+                            </td>
+                            <td class="tablaproductos btb brl pd" style="color: #0100fe;" colspan="2">
+                                {!quote.Opportunity.CurrencyIsoCode} <apex:outputText value="{0, number, ###,###,##0}">
+                                    <apex:param value="{!n.TotalPrice}" />
+                                </apex:outputText>
+                            </td>
+                        </tr>
+                    </apex:outputPanel>
 
                     <!-- RENTA: Direccion -->
                     <apex:outputPanel rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}" layout="none">

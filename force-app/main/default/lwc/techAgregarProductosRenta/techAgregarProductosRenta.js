@@ -163,9 +163,10 @@ export default class TechAgregarProductosRenta extends LightningElement {
                         capturedPrice: product.listPrice,
                         quantity: 1,
                         factor: DEFAULT_FACTOR,
+                        discount: null,
                         tiempoEntrega: product.tiempoEntrega,
                         direccion: '',
-                        totalPrice: this.calcTotal(product.listPrice, 1, DEFAULT_FACTOR)
+                        totalPrice: this.calcTotal(product.listPrice, 1, DEFAULT_FACTOR, null)
                     }
                 ];
             }
@@ -190,8 +191,8 @@ export default class TechAgregarProductosRenta extends LightningElement {
         const field = event.target.dataset.field;
         let value = event.target.value;
 
-        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor') {
-            value = Number(value);
+        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor' || field === 'discount') {
+            value = value ? Number(value) : null;
         }
 
         this.selectedLines = this.selectedLines.map((line) => {
@@ -199,16 +200,20 @@ export default class TechAgregarProductosRenta extends LightningElement {
                 return line;
             }
             const updated = { ...line, [field]: value };
-            updated.totalPrice = this.calcTotal(updated.capturedPrice, updated.quantity, updated.factor);
+            updated.totalPrice = this.calcTotal(updated.capturedPrice, updated.quantity, updated.factor, updated.discount);
             return updated;
         });
     }
 
-    calcTotal(capturedPrice, quantity, factor) {
+    calcTotal(capturedPrice, quantity, factor, discount) {
         if (!capturedPrice || !quantity || !factor) {
             return 0;
         }
-        return (capturedPrice / factor) * quantity;
+        let base = (capturedPrice / factor) * quantity;
+        if (discount && discount > 0) {
+            base = base * (1 - (discount / 100));
+        }
+        return base;
     }
 
     // ---------- Guardar / Cerrar ----------
@@ -220,6 +225,7 @@ export default class TechAgregarProductosRenta extends LightningElement {
             capturedPrice: parseFloat(l.capturedPrice),
             quantity: parseFloat(l.quantity),
             factor: parseFloat(l.factor),
+            discount: l.discount ? parseFloat(l.discount) : null,
             tiempoEntrega: l.tiempoEntrega || null,
             direccion: l.direccion || null
         }));

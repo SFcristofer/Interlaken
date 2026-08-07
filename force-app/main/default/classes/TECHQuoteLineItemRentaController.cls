@@ -96,7 +96,7 @@ public with sharing class TECHQuoteLineItemRentaController {
         for (QuoteLineItem qli : [
             SELECT Id, Product2Id, PricebookEntryId, Quantity,
                    ListPrice, UnitPrice, Discount, TECH_Factor__c, TotalPrice,
-                   Tiempo_de_Entrega__c, Direccion__c,
+                   Tiempo_de_Entrega__c, Int_Tiempo_de_entrega__c, Direccion__c,
                    Product2.Name, Product2.ProductCode
             FROM QuoteLineItem
             WHERE QuoteId = :quoteId
@@ -114,7 +114,7 @@ public with sharing class TECHQuoteLineItemRentaController {
             w.factor = qli.TECH_Factor__c;
             w.discount = qli.Discount;
             w.totalPrice = qli.TotalPrice;
-            w.tiempoEntrega = qli.Tiempo_de_Entrega__c;
+            w.tiempoEntrega = String.isNotBlank(qli.Int_Tiempo_de_entrega__c) ? qli.Int_Tiempo_de_entrega__c : qli.Tiempo_de_Entrega__c;
             w.direccion = qli.Direccion__c;
             w.capturedPrice = (qli.TECH_Factor__c != null && qli.UnitPrice != null)
                 ? qli.UnitPrice * qli.TECH_Factor__c
@@ -184,7 +184,9 @@ public with sharing class TECHQuoteLineItemRentaController {
             qli.Quantity = w.quantity;
             qli.UnitPrice = w.capturedPrice / w.factor;
             qli.TECH_Factor__c = w.factor;
+            qli.Discount = w.discount;
             qli.Direccion__c = w.direccion;
+            qli.Int_Tiempo_de_entrega__c = w.tiempoEntrega;
             toInsert.add(qli);
         }
 
@@ -212,7 +214,9 @@ public with sharing class TECHQuoteLineItemRentaController {
                 Quantity = w.quantity,
                 UnitPrice = w.capturedPrice / w.factor,
                 TECH_Factor__c = w.factor,
-                Direccion__c = w.direccion
+                Discount = w.discount,
+                Direccion__c = w.direccion,
+                Int_Tiempo_de_entrega__c = w.tiempoEntrega
             );
             toUpdate.add(qli);
         }

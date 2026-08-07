@@ -335,12 +335,13 @@
                   <th  class="brr" style="width:12%; text-align:center">Foto</th>
                   <th  class="brr" style="width:7%">Capacidad de Carga (kg)</th>
                   <th  class="brr" style="width:8%">Tipo Mástil / Altura de Carga (mts.)</th>
-                  <th  class="brr" style="width:16%">Descripción</th>
+                  <th  class="brr" style="width:14%">Descripción</th>
                   <th  class="brr" style="width:7%">Tiempo de Entrega</th>
                   <th  class="brr" style="width:3%">Piezas</th>
                     <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}">
                         <th class="brr" style="width:9%">Precio Unitario Mensual de Renta ({!quote.Opportunity.CurrencyIsoCode})</th>
-                        <th class="brr" style="width:15%">Dirección</th>
+                        <th class="brr" style="width:12%">Dirección</th>
+                        <th class="brr" style="width:5%">Descuento</th>
                         <th class="brr" style="width:9%">Precio Mensual Total de Renta ({!quote.Opportunity.CurrencyIsoCode})</th>
                     </apex:outputText>
                     <apex:outputText rendered="{!quote.Opportunity.RecordType.Name != 'Renta'}">
@@ -399,6 +400,9 @@
                         <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}">
                             <td class="pd btb brl" style="font-size:7pt; color: #000000; word-wrap: break-word; text-align: left;">
                                 {!n.Direccion__c}
+                            </td>
+                            <td class="pd btb brl" style="color: #0100fe;">
+                                {!IF(ISBLANK(n.Discount) || n.Discount == 0, 'N/A', TEXT(FLOOR(n.Discount)) + '%')}
                             </td>
                         </apex:outputText>
                         <apex:outputText rendered="{!quote.Opportunity.RecordType.Name != 'Renta'}">
@@ -462,6 +466,7 @@
 
                         <apex:outputText rendered="{!quote.Opportunity.RecordType.Name == 'Renta'}">
                             <td class="pd btb pl pr brl">N/A</td>
+                            <td class="pd btb pl pr brl">N/A</td>
                         </apex:outputText>
                         <apex:outputText rendered="{!quote.Opportunity.RecordType.Name != 'Renta'}">
                             <apex:outputText rendered="{!quote.Int_MostrarDescuento__c == 'Si'}">
@@ -483,7 +488,7 @@
                 <apex:outputPanel layout="none" rendered="{!quote.Mostrar_Totales__c == 'Si'}">
                     <tr class="btb">
                         <td 
-                        colspan="{!IF(AND(quote.Opportunity.RecordType.Name != 'Renta', quote.Int_MostrarDescuento__c == 'No'), 4, 5)}" 
+                        colspan="{!IF(quote.Opportunity.RecordType.Name == 'Renta', 6, IF(quote.Int_MostrarDescuento__c == 'No', 4, 5))}" 
                         class="tablaproductos btb" 
                         style="border-left: 1px solid black">
 

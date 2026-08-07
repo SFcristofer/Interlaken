@@ -1,0 +1,25 @@
+﻿ÔöîÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔö¼ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÉ
+Ôöé DEVELOPERNAME                                        Ôöé MASTERLABEL     Ôöé
+Ôö£ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔö╝ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöñ
+Ôöé Validaci_n_de_cotizaci_n                             Ôöé [1mnull[22m            Ôöé
+Ôöé SEGUIMIENTO                                          Ôöé [1mnull[22m            Ôöé
+Ôöé NUEVO_PROSPECTO                                      Ôöé NUEVO PROSPECTO Ôöé
+Ôöé PROSECTOS_NUEVOS                                     Ôöé [1mnull[22m            Ôöé
+Ôöé Guardar_Cotizacion                                   Ôöé [1mnull[22m            Ôöé
+Ôöé Cotizacion_Unica_PDF                                 Ôöé [1mnull[22m            Ôöé
+Ôöé Datos_del_contacto                                   Ôöé [1mnull[22m            Ôöé
+Ôöé Plantillas_de_corrreos                               Ôöé [1mnull[22m            Ôöé
+Ôöé Funci_n_del_contacto_de_oportunidades_Agregar_nombre Ôöé [1mnull[22m            Ôöé
+Ôöé Oportunidad_enviar_correo                            Ôöé [1mnull[22m            Ôöé
+Ôöé Cotizacion_SeguimientoMail4_7                        Ôöé [1mnull[22m            Ôöé
+Ôöé Cotizacion_Seguimiento_mail                          Ôöé [1mnull[22m            Ôöé
+Ôöé Cotizaci_n_crear_tarea_llamada                       Ôöé [1mnull[22m            Ôöé
+Ôöé Cotizacion_activar_envio_PDF                         Ôöé [1mnull[22m            Ôöé
+Ôöé Cotizacion_enviar_correos                            Ôöé [1mnull[22m            Ôöé
+Ôöé Cotizacion_Actualizar_contacto                       Ôöé [1mnull[22m            Ôöé
+Ôöé Actualizar_descripci_n_Partida_de_presupuesto        Ôöé [1mnull[22m            Ôöé
+Ôöé Agregar_descripci_n                                  Ôöé [1mnull[22m            Ôöé
+Ôöé Seguimiento_Cotizaciones_Escalable                   Ôöé [1mnull[22m            Ôöé
+ÔööÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔö┤ÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÇÔöÿ
+
+[1mTotal number of records retrieved: 19.[22m

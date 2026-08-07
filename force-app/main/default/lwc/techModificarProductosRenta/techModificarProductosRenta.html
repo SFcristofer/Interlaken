@@ -21,7 +21,8 @@
                 </template>
 
                 <template lwc:if={hasLines}>
-                    <table class="slds-table slds-table_cell-buffer slds-table_bordered">
+                    <div class="slds-scrollable_x">
+                        <table class="slds-table slds-table_cell-buffer slds-table_bordered">
                         <thead>
                             <tr class="slds-line-height_reset">
                                 <th>Producto</th>
@@ -30,6 +31,7 @@
                                 <th style="width:7rem;">Unidades</th>
                                 <th style="width:9rem;">Tiempo de Entrega</th>
                                 <th style="width:10rem;">Dirección</th>
+                                <th style="width:6rem;">Descuento (%)</th>
                                 <th style="width:7rem;">Mensualidades</th>
                                 <th style="width:9rem;">Precio de renta total</th>
                             </tr>
@@ -90,6 +92,17 @@
                                     <td>
                                         <lightning-input
                                             type="number"
+                                            step="0.01"
+                                            variant="label-hidden"
+                                            value={line.discount}
+                                            data-id={line.id}
+                                            data-field="discount"
+                                            onchange={handleLineChange}
+                                        ></lightning-input>
+                                    </td>
+                                    <td>
+                                        <lightning-input
+                                            type="number"
                                             step="any"
                                             variant="label-hidden"
                                             value={line.factor}
@@ -107,7 +120,8 @@
                                 </tr>
                             </template>
                         </tbody>
-                    </table>
+                        </table>
+                    </div>
                 </template>
 
                 <template lwc:else>
