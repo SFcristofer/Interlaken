@@ -41,7 +41,7 @@ export default class ModificarProductosRenta extends LightningElement {
         const field = event.target.dataset.field;
         let value = event.target.value;
 
-        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor' || field === 'discount') {
+        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor' || field === 'discount' || field === 'mensualidad') {
             value = value ? Number(value) : null;
         }
 
@@ -77,15 +77,16 @@ export default class ModificarProductosRenta extends LightningElement {
             capturedPrice: parseFloat(l.capturedPrice),
             quantity: parseFloat(l.quantity),
             factor: parseFloat(l.factor),
-            discount: l.discount ? parseFloat(l.discount) : null,
+            mensualidad: l.mensualidad ? parseFloat(l.mensualidad) : null,
+            discount: l.discount ? parseFloat(l.discount) : 0,
             direccion: l.direccion || null,
             tiempoEntrega: l.tiempoEntrega || null
         }));
 
-        const invalid = payload.find((l) => !l.factor || isNaN(l.factor) || l.factor <= 0);
+        const invalid = payload.find((l) => isNaN(l.factor) || l.factor <= 0);
         if (invalid) {
-            const name = this.lines.find((sl) => sl.id === invalid.id)?.productName || '';
-            this.showToast('Error', `Las Mensualidades de "${name}" deben ser mayores a 0.`, 'error');
+            const name = this.lines.find((sl) => sl.id === invalid.id)?.productName || 'Producto Desconocido';
+            this.showToast('Error', `El Factor de "${name}" debe ser mayor a 0.`, 'error');
             return;
         }
 

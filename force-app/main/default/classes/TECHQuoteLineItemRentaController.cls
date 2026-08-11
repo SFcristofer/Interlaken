@@ -31,6 +31,7 @@ public with sharing class TECHQuoteLineItemRentaController {
         @AuraEnabled public Decimal totalPrice;
         @AuraEnabled public String tiempoEntrega;
         @AuraEnabled public String direccion;
+        @AuraEnabled public Decimal mensualidad;
     }
 
     /**
@@ -96,7 +97,7 @@ public with sharing class TECHQuoteLineItemRentaController {
         for (QuoteLineItem qli : [
             SELECT Id, Product2Id, PricebookEntryId, Quantity,
                    ListPrice, UnitPrice, Discount, TECH_Factor__c, TotalPrice,
-                   Tiempo_de_Entrega__c, Int_Tiempo_de_entrega__c, Direccion__c,
+                   Tiempo_de_Entrega__c, Int_Tiempo_de_entrega__c, Direccion__c, TECH_Mensualidad__c,
                    Product2.Name, Product2.ProductCode
             FROM QuoteLineItem
             WHERE QuoteId = :quoteId
@@ -116,6 +117,7 @@ public with sharing class TECHQuoteLineItemRentaController {
             w.totalPrice = qli.TotalPrice;
             w.tiempoEntrega = String.isNotBlank(qli.Int_Tiempo_de_entrega__c) ? qli.Int_Tiempo_de_entrega__c : qli.Tiempo_de_Entrega__c;
             w.direccion = qli.Direccion__c;
+            w.mensualidad = qli.TECH_Mensualidad__c;
             w.capturedPrice = (qli.TECH_Factor__c != null && qli.UnitPrice != null)
                 ? qli.UnitPrice * qli.TECH_Factor__c
                 : qli.UnitPrice;
@@ -187,6 +189,7 @@ public with sharing class TECHQuoteLineItemRentaController {
             qli.Discount = w.discount;
             qli.Direccion__c = w.direccion;
             qli.Int_Tiempo_de_entrega__c = w.tiempoEntrega;
+            qli.TECH_Mensualidad__c = w.mensualidad;
             toInsert.add(qli);
         }
 
@@ -216,7 +219,8 @@ public with sharing class TECHQuoteLineItemRentaController {
                 TECH_Factor__c = w.factor,
                 Discount = w.discount,
                 Direccion__c = w.direccion,
-                Int_Tiempo_de_entrega__c = w.tiempoEntrega
+                Int_Tiempo_de_entrega__c = w.tiempoEntrega,
+                TECH_Mensualidad__c = w.mensualidad
             );
             toUpdate.add(qli);
         }
@@ -236,7 +240,7 @@ public with sharing class TECHQuoteLineItemRentaController {
 
     private static void validateFactor(Decimal factor) {
         if (factor == null || factor == 0) {
-            throw new AuraHandledException('Las Mensualidades deben ser mayores a 0.');
+            throw new AuraHandledException('El Factor debe ser mayor a 0.');
         }
     }
 }

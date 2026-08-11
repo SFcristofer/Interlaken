@@ -103,6 +103,7 @@
                                     <th style="width:9rem;">Tiempo de Entrega</th>
                                     <th style="width:10rem;">Dirección</th>
                                     <th style="width:6rem;">Descuento (%)</th>
+                                    <th style="width:7rem;">Factor</th>
                                     <th style="width:7rem;">Mensualidades</th>
                                     <th style="width:9rem;">Precio de renta total</th>
                                     <th style="width:3rem;"></th>
@@ -180,6 +181,16 @@
                                                 value={line.factor}
                                                 data-id={line.pricebookEntryId}
                                                 data-field="factor"
+                                                onchange={handleLineChange}
+                                            ></lightning-input>
+                                        </td>
+                                        <td>
+                                            <lightning-input
+                                                type="text"
+                                                variant="label-hidden"
+                                                value={line.mensualidad}
+                                                data-id={line.pricebookEntryId}
+                                                data-field="mensualidad"
                                                 onchange={handleLineChange}
                                             ></lightning-input>
                                         </td>

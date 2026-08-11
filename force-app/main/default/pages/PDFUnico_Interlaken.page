@@ -447,7 +447,7 @@
                             <td class="tablaproductos btb brl pd" style="background-color:#d9d8d8" colspan="4">Dirección</td>
                         </tr>
                         <tr>
-                            <td class="pd btb brl" style="text-align: left; font-size:7pt;" colspan="4">
+                            <td class="pd btb brl" style="text-align: center; font-size:7pt;" colspan="4">
                                 {!n.Direccion__c}
                             </td>
                         </tr>

@@ -163,6 +163,7 @@ export default class TechAgregarProductosRenta extends LightningElement {
                         capturedPrice: product.listPrice,
                         quantity: 1,
                         factor: DEFAULT_FACTOR,
+                        mensualidad: '',
                         discount: null,
                         tiempoEntrega: product.tiempoEntrega,
                         direccion: '',
@@ -191,7 +192,7 @@ export default class TechAgregarProductosRenta extends LightningElement {
         const field = event.target.dataset.field;
         let value = event.target.value;
 
-        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor' || field === 'discount') {
+        if (field === 'quantity' || field === 'capturedPrice' || field === 'factor' || field === 'discount' || field === 'mensualidad') {
             value = value ? Number(value) : null;
         }
 
@@ -225,17 +226,18 @@ export default class TechAgregarProductosRenta extends LightningElement {
             capturedPrice: parseFloat(l.capturedPrice),
             quantity: parseFloat(l.quantity),
             factor: parseFloat(l.factor),
-            discount: l.discount ? parseFloat(l.discount) : null,
+            mensualidad: l.mensualidad ? parseFloat(l.mensualidad) : null,
+            discount: l.discount ? parseFloat(l.discount) : 0,
             tiempoEntrega: l.tiempoEntrega || null,
             direccion: l.direccion || null
         }));
 
-        const invalid = payload.find((l) => !l.factor || isNaN(l.factor) || l.factor <= 0);
+        const invalid = payload.find((l) => isNaN(l.factor) || l.factor <= 0);
         if (invalid) {
             const name = this.selectedLines.find(
                 (sl) => sl.pricebookEntryId === invalid.pricebookEntryId
             )?.productName || '';
-            this.showToast('Error', `Las Mensualidades de "${name}" deben ser mayores a 0.`, 'error');
+            this.showToast('Error', `El Factor de "${name}" debe ser mayor a 0.`, 'error');
             return;
         }
 

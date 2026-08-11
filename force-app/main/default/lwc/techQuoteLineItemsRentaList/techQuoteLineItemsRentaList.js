@@ -13,8 +13,9 @@ const COLUMNS = [
     { label: 'Tiempo de Entrega', fieldName: 'tiempoEntrega', editable: true },
     { label: 'Dirección', fieldName: 'direccion', type: 'text', editable: true },
     { label: 'Descuento (%)', fieldName: 'discount', type: 'number', editable: true, typeAttributes: { minimumFractionDigits: 2 } },
-    { label: 'Mensualidades', fieldName: 'factor', type: 'number', editable: true,
+    { label: 'Factor', fieldName: 'factor', type: 'number', editable: true,
       typeAttributes: { minimumFractionDigits: 2 } },
+    { label: 'Mensualidades', fieldName: 'mensualidad', type: 'number', editable: true },
     { label: 'Precio de renta total', fieldName: 'totalPrice', type: 'currency' },
     {
         type: 'action',
@@ -90,6 +91,7 @@ export default class TechQuoteLineItemsRentaList extends LightningElement {
                 capturedPrice: parseFloat(merged.capturedPrice),
                 quantity: parseFloat(merged.quantity),
                 factor: parseFloat(merged.factor),
+                mensualidad: merged.mensualidad ? parseFloat(merged.mensualidad) : null,
                 discount: merged.discount ? parseFloat(merged.discount) : null,
                 direccion: merged.direccion,
                 tiempoEntrega: merged.tiempoEntrega
